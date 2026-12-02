@@ -188,8 +188,6 @@
     outline: 3px solid var(--paprika-deep);
     outline-offset: 2px;
   }
-  .chip-near.is-current { box-shadow: inset 0 0 0 2px var(--gold-deep); }
-  #nearOnly:checked + .chip-near.is-current { box-shadow: none; }
   nav.cats a.is-active {
     background: var(--paprika);
     border-color: var(--paprika-deep);
@@ -265,18 +263,29 @@
     padding: 0.1rem 0.45rem;
     vertical-align: 0.1em;
   }
-  #perto {
-    margin-top: 0.85rem;
-    padding: 0.85rem 0.55rem 0.35rem;
-    background: linear-gradient(180deg, rgba(196, 161, 90, 0.34), rgba(196, 161, 90, 0.1) 9rem, rgba(244, 239, 228, 0) 16rem);
-    border: 1px solid rgba(196, 161, 90, 0.75);
-    border-radius: 16px;
-    box-shadow: inset 0 4px 0 var(--gold);
-  }
   .lede {
     margin: -0.2rem 0 0.85rem;
     color: var(--muted);
     font-size: 0.95rem;
+  }
+  .near-note {
+    margin: 0.85rem 0 0.15rem;
+    padding: 0.75rem 0.85rem;
+    background: rgba(196, 161, 90, 0.22);
+    border: 1px solid rgba(196, 161, 90, 0.75);
+    border-radius: 14px;
+    box-shadow: inset 3px 0 0 var(--gold);
+    color: var(--ink);
+    font-size: 0.95rem;
+    line-height: 1.4;
+  }
+  .near-note[hidden] { display: none !important; }
+  .near-note-title {
+    display: block;
+    margin-bottom: 0.2rem;
+    font-family: Georgia, "Iowan Old Style", Palatino, "Palatino Linotype", serif;
+    font-size: 1.05rem;
+    font-weight: 700;
   }
   .subhead {
     font-size: 1.05rem;
@@ -467,60 +476,12 @@
 
   <main class="wrap">
     <p class="status" id="status" role="status" aria-live="polite"></p>
+    <p class="near-note" id="nearNote" hidden>
+      <strong class="near-note-title">Perto do trabalho</strong>
+      A partir de R. Bárbara Heliodora, 399 — Centro, Governador Valadares. Distâncias em linha reta, aproximadas. “Perto” significa até cerca de 1 km a pé, só quando o número do endereço pôde ser localizado no mapa.
+    </p>
 
-    <section class="section hero-near" id="perto">
-      <h2 class="tone-perto"><span class="sec-icon" aria-hidden="true"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="3.1"/><path d="M5.5 20.2v-1.1A4.8 4.8 0 0 1 10.2 14.4h3.6a4.8 4.8 0 0 1 4.7 4.7v1.1"/></svg></span><span class="sec-label">Perto do trabalho</span></h2>
-      <p class="lede">A partir de R. Bárbara Heliodora, 399 — Centro, Governador Valadares. Distâncias em linha reta, aproximadas. “Perto” significa até cerca de 1 km a pé, só quando o número do endereço pôde ser localizado no mapa.</p>
-      <h3 class="subhead tone-restaurantes"><span class="sec-icon" aria-hidden="true"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 2v7c0 1.1.9 2 2 2h4a2 2 0 0 0 2-2V2"/><path d="M7 2v20"/><path d="M21 15V2a5 5 0 0 0-5 5v6c0 1.1.9 2 2 2h3Zm0 0v7"/></svg></span><span class="sec-label">Restaurantes <span class="count">1</span></span></h3>
-      <div class="grid" id="near-rest">
-        
-<article class="card" id="p-boutique-do-sabor-rua-pecanha-587" data-search="boutique do sabor  rua pecanha, 587" data-perto="1" data-cat="restaurantes">
-  <div class="card-top"><h3>Boutique do Sabor</h3></div>
-  <div class="dist">~137 m · ~2 min a pé</div>
-  <p class="addr">Rua Peçanha, 587</p>
-  <p class="phone">(33) 3271-5366</p>
-  <div class="actions"><a class="btn call" href="tel:+553332715366" aria-label="Ligar para Boutique do Sabor, (33) 3271-5366"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg><span>Ligar</span></a><a class="btn maps" href="https://www.google.com/maps/search/?api=1&amp;query=Rua+Pe%C3%A7anha%2C+587%2C+Governador+Valadares%2C+MG" target="_blank" rel="noopener" aria-label="Ver Boutique do Sabor no mapa"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s7-6.2 7-11a7 7 0 1 0-14 0c0 4.8 7 11 7 11z"/><circle cx="12" cy="10" r="2.4"/></svg><span>Ver no mapa</span></a></div>
-</article>
-      </div>
-      <h3 class="subhead tone-lanchonetes"><span class="sec-icon" aria-hidden="true"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M17 8h1a4 4 0 1 1 0 8h-1"/><path d="M3 8h14v9a4 4 0 0 1-4 4H7a4 4 0 0 1-4-4Z"/><path d="M6 2v2"/><path d="M10 2v2"/><path d="M14 2v2"/></svg></span><span class="sec-label">Lanchonetes, padarias e cafés <span class="count">4</span></span></h3>
-      <div class="grid" id="near-lanches">
-        
-<article class="card" id="p-cafe-sabores-rua-barao-do-rio-branco-432" data-search="cafe sabores  rua barao do rio branco, 432" data-perto="1" data-cat="lanchonetes">
-  <div class="card-top"><h3>Café Sabores</h3><div class="badges"><span class="badge delivery">Delivery</span></div></div>
-  <div class="dist">~191 m · ~2 min a pé <span class="approx">aprox.</span></div>
-  <p class="addr">Rua Barão do Rio Branco, 432</p>
-  <p class="phone">(33) 98759-2416</p>
-  <div class="actions"><a class="btn call" href="tel:+5533987592416" aria-label="Ligar para Café Sabores, (33) 98759-2416"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg><span>Ligar</span></a><a class="btn maps" href="https://www.google.com/maps/search/?api=1&amp;query=Rua+Bar%C3%A3o+do+Rio+Branco%2C+432%2C+Governador+Valadares%2C+MG" target="_blank" rel="noopener" aria-label="Ver Café Sabores no mapa"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s7-6.2 7-11a7 7 0 1 0-14 0c0 4.8 7 11 7 11z"/><circle cx="12" cy="10" r="2.4"/></svg><span>Ver no mapa</span></a></div>
-</article>
-
-<article class="card" id="p-nutri-sucos-avenida-minas-gerais-675-loja-02" data-search="nutri sucos  avenida minas gerais, 675 - loja 02" data-perto="1" data-cat="lanchonetes">
-  <div class="card-top"><h3>Nutri Sucos</h3><div class="badges"><span class="badge delivery">Delivery</span></div></div>
-  <div class="dist">~218 m · ~3 min a pé <span class="approx">aprox.</span></div>
-  <p class="addr">Avenida Minas Gerais, 675 - loja 02</p>
-  <p class="phone">(33) 3276-4448</p>
-  <div class="actions"><a class="btn call" href="tel:+553332764448" aria-label="Ligar para Nutri Sucos, (33) 3276-4448"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg><span>Ligar</span></a><a class="btn maps" href="https://www.google.com/maps/search/?api=1&amp;query=Avenida+Minas+Gerais%2C+675+-+loja+02%2C+Governador+Valadares%2C+MG" target="_blank" rel="noopener" aria-label="Ver Nutri Sucos no mapa"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s7-6.2 7-11a7 7 0 1 0-14 0c0 4.8 7 11 7 11z"/><circle cx="12" cy="10" r="2.4"/></svg><span>Ver no mapa</span></a></div>
-</article>
-
-<article class="card" id="p-padaria-guanabara-iii-avenida-sete-de-setembro-2717" data-search="padaria guanabara iii  avenida sete de setembro, 2717" data-perto="1" data-cat="lanchonetes">
-  <div class="card-top"><h3>Padaria Guanabara III</h3></div>
-  <div class="dist">~357 m · ~4 min a pé <span class="approx">aprox.</span></div>
-  <p class="addr">Avenida Sete de Setembro, 2717</p>
-  <p class="phone">(33) 3203-8896</p>
-  <div class="actions"><a class="btn call" href="tel:+553332038896" aria-label="Ligar para Padaria Guanabara III, (33) 3203-8896"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg><span>Ligar</span></a><a class="btn maps" href="https://www.google.com/maps/search/?api=1&amp;query=Avenida+Sete+de+Setembro%2C+2717%2C+Governador+Valadares%2C+MG" target="_blank" rel="noopener" aria-label="Ver Padaria Guanabara III no mapa"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s7-6.2 7-11a7 7 0 1 0-14 0c0 4.8 7 11 7 11z"/><circle cx="12" cy="10" r="2.4"/></svg><span>Ver no mapa</span></a></div>
-</article>
-
-<article class="card" id="p-padaria-guanabara-rua-afonso-pena-1981" data-search="padaria guanabara  rua afonso pena, 1981" data-perto="1" data-cat="lanchonetes">
-  <div class="card-top"><h3>Padaria Guanabara</h3><div class="badges"><span class="badge delivery">Delivery</span></div></div>
-  <div class="dist">~769 m · ~9 min a pé</div>
-  <p class="addr">Rua Afonso Pena, 1981</p>
-  <p class="phone">(33) 3271-4141</p>
-  <div class="actions"><a class="btn call" href="tel:+553332714141" aria-label="Ligar para Padaria Guanabara, (33) 3271-4141"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg><span>Ligar</span></a><a class="btn maps" href="https://www.google.com/maps/search/?api=1&amp;query=Rua+Afonso+Pena%2C+1981%2C+Governador+Valadares%2C+MG" target="_blank" rel="noopener" aria-label="Ver Padaria Guanabara no mapa"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s7-6.2 7-11a7 7 0 1 0-14 0c0 4.8 7 11 7 11z"/><circle cx="12" cy="10" r="2.4"/></svg><span>Ver no mapa</span></a></div>
-</article>
-      </div>
-    </section>
-
-    
-<section class="section" id="restaurantes" data-sec="restaurantes">
+    <section class="section" id="restaurantes" data-sec="restaurantes">
   <h2 class="tone-restaurantes"><span class="sec-icon" aria-hidden="true"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 2v7c0 1.1.9 2 2 2h4a2 2 0 0 0 2-2V2"/><path d="M7 2v20"/><path d="M21 15V2a5 5 0 0 0-5 5v6c0 1.1.9 2 2 2h3Zm0 0v7"/></svg></span><span class="sec-label">Restaurantes <span class="count">3</span></span></h2>
   <div class="grid">
     
@@ -1402,6 +1363,8 @@
   function apply() {
     var text = norm(q.value.trim());
     var onlyNear = near.checked;
+    var note = document.getElementById("nearNote");
+    if (note) note.hidden = !onlyNear;
     cards.forEach(function (card) {
       var hay = card.getAttribute("data-search") || "";
       var isNear = card.getAttribute("data-perto") === "1";
@@ -1485,11 +1448,8 @@
       if (on) a.setAttribute("aria-current", "location");
       else a.removeAttribute("aria-current");
     });
-    var nearLabel = document.querySelector(".chip-near");
-    if (nearLabel) nearLabel.classList.toggle("is-current", id === "perto");
     if (!scrollChip) return;
-    var el = id === "perto" ? nearLabel : document.querySelector('nav.cats a[href="#' + id + '"]');
-    ensureChipVisible(el);
+    ensureChipVisible(document.querySelector('nav.cats a[href="#' + id + '"]'));
   }
 
   function spy() {
@@ -1502,7 +1462,7 @@
     });
     if (!current) {
       var first = document.querySelector("main section.section:not(.empty)");
-      current = first ? first.id : "perto";
+      current = first ? first.id : "restaurantes";
     }
     if (current !== currentId) {
       currentId = current;
@@ -1513,10 +1473,8 @@
   q.addEventListener("input", apply);
   near.addEventListener("change", apply);
   near.addEventListener("change", function () {
-    if (!near.checked) return;
-    var alvo = status.style.display === "block" ? status : document.getElementById("perto");
-    if (!alvo) return;
-    alvo.scrollIntoView({ behavior: prefersReduced() ? "auto" : "smooth", block: "start" });
+    if (!near.checked || status.style.display !== "block") return;
+    status.scrollIntoView({ behavior: prefersReduced() ? "auto" : "smooth", block: "start" });
   });
 
   document.querySelectorAll("nav.cats a.chip").forEach(function (a) {
