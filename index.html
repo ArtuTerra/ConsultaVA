@@ -1,0 +1,1539 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Onde usar o vale-refeição · Governador Valadares</title>
+<meta name="description" content="102 estabelecimentos que aceitam o vale-refeição BigCard em Governador Valadares, organizados por tipo e com os mais próximos do trabalho.">
+<style>
+  :root {
+    --paper: #f4efe4;
+    --paper-2: #fffdf8;
+    --ink: #1c1914;
+    --muted: #5e584e;
+    --line: #e3dac8;
+    --paprika: #b43b22;
+    --paprika-deep: #8e2a16;
+    --forest: #1d5a4a;
+    --forest-soft: #dceee7;
+    --gold: #c4a15a;
+    --shadow: 0 10px 28px rgba(40, 28, 16, 0.08);
+    --radius: 18px;
+  }
+  * { box-sizing: border-box; }
+  html { scroll-behavior: smooth; }
+  body {
+    margin: 0;
+    background: radial-gradient(1200px 500px at 10% -10%, #fbf6ea, var(--paper));
+    color: var(--ink);
+    font-family: "Segoe UI", "SF Pro Text", Roboto, "Helvetica Neue", Arial, sans-serif;
+    font-size: 17px;
+    line-height: 1.45;
+  }
+  a { color: var(--paprika-deep); }
+  header.top {
+    position: sticky;
+    top: 0;
+    z-index: 20;
+    background: rgba(244, 239, 228, 0.94);
+    backdrop-filter: blur(10px);
+    border-bottom: 1px solid var(--line);
+  }
+  .wrap { width: min(920px, calc(100% - 1.5rem)); margin: 0 auto; }
+  .hero {
+    padding: 1.15rem 0 0.7rem;
+  }
+  .kicker {
+    display: inline-block;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    font-size: 0.72rem;
+    font-weight: 700;
+    color: var(--paprika);
+    margin: 0 0 0.35rem;
+  }
+  h1 {
+    font-family: Georgia, "Iowan Old Style", "Palatino Linotype", serif;
+    font-weight: 700;
+    font-size: clamp(1.55rem, 4.5vw, 2.15rem);
+    line-height: 1.15;
+    margin: 0 0 0.35rem;
+  }
+  .sub {
+    margin: 0;
+    color: var(--muted);
+    font-size: 0.98rem;
+  }
+  .tools {
+    display: grid;
+    gap: 0.6rem;
+    padding: 0.7rem 0 0.75rem;
+  }
+  .search {
+    width: 100%;
+    border: 1px solid #d7ccb7;
+    background: var(--paper-2);
+    border-radius: 999px;
+    padding: 0.75rem 1rem;
+    font-size: 1rem;
+    color: var(--ink);
+  }
+  .search:focus { outline: 2px solid var(--paprika); outline-offset: 1px; }
+  .toggle {
+    display: flex;
+    align-items: center;
+    gap: 0.55rem;
+    font-weight: 600;
+    color: var(--ink);
+    user-select: none;
+  }
+  .toggle input { width: 1.15rem; height: 1.15rem; accent-color: var(--paprika); }
+  nav.cats {
+    display: flex;
+    gap: 0.45rem;
+    overflow-x: auto;
+    padding: 0 0 0.75rem;
+    scrollbar-width: none;
+  }
+  nav.cats::-webkit-scrollbar { display: none; }
+  nav.cats a {
+    flex: 0 0 auto;
+    text-decoration: none;
+    color: var(--ink);
+    background: var(--paper-2);
+    border: 1px solid var(--line);
+    border-radius: 999px;
+    padding: 0.42rem 0.75rem;
+    font-size: 0.86rem;
+    white-space: nowrap;
+  }
+  nav.cats a strong { color: var(--paprika); }
+  section { padding: 1.25rem 0 0.4rem; }
+  h2 {
+    font-family: Georgia, "Iowan Old Style", Palatino, serif;
+    font-size: 1.45rem;
+    margin: 0 0 0.85rem;
+    display: flex;
+    align-items: baseline;
+    gap: 0.5rem;
+  }
+  h2 .count, .subhead .count {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    min-width: 1.6rem;
+    background: #efe4cf;
+    color: var(--ink);
+    border-radius: 999px;
+    font-family: "Segoe UI", sans-serif;
+    font-size: 0.85rem;
+    padding: 0.1rem 0.45rem;
+  }
+  .lede {
+    margin: -0.4rem 0 1rem;
+    color: var(--muted);
+    font-size: 0.95rem;
+  }
+  .subhead {
+    font-size: 1.08rem;
+    margin: 1.1rem 0 0.7rem;
+    font-weight: 700;
+  }
+  .grid {
+    display: grid;
+    gap: 0.8rem;
+  }
+  .card {
+    background: var(--paper-2);
+    border: 1px solid var(--line);
+    border-radius: var(--radius);
+    box-shadow: var(--shadow);
+    padding: 0.95rem 1rem 1rem;
+  }
+  .card-top {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.35rem 0.5rem;
+    align-items: flex-start;
+    justify-content: space-between;
+  }
+  .card h3 {
+    margin: 0;
+    font-size: 1.12rem;
+    letter-spacing: -0.01em;
+    flex: 1 1 12rem;
+  }
+  .hint {
+    color: var(--muted);
+    font-size: 0.9rem;
+    margin: 0.15rem 0 0.15rem;
+  }
+  .addr {
+    margin: 0.3rem 0 0.25rem;
+    color: var(--ink);
+  }
+  .dist {
+    color: var(--forest);
+    font-weight: 650;
+    font-size: 0.95rem;
+    margin: 0.15rem 0 0.55rem;
+  }
+  .dist.unknown { color: #8a5a22; font-weight: 600; }
+  .approx { color: var(--muted); font-weight: 500; font-size: 0.82rem; }
+  .badge {
+    display: inline-block;
+    font-size: 0.72rem;
+    font-weight: 700;
+    letter-spacing: 0.04em;
+    text-transform: uppercase;
+    border-radius: 999px;
+    padding: 0.22rem 0.5rem;
+  }
+  .badge.perto { background: #f3d2c8; color: var(--paprika-deep); }
+  .badge.delivery { background: var(--forest-soft); color: var(--forest); }
+  .actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.45rem;
+  }
+  .btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 44px;
+    padding: 0.45rem 0.85rem;
+    border-radius: 999px;
+    text-decoration: none;
+    font-weight: 650;
+    font-size: 0.95rem;
+    border: 1px solid transparent;
+  }
+  .btn.call { background: var(--paprika); color: #fff; }
+  .btn.maps { background: #fff; color: var(--ink); border-color: #d7ccb7; }
+  .btn.disabled {
+    background: #f0e8d8;
+    color: var(--muted);
+    border-color: var(--line);
+    font-weight: 500;
+  }
+  .empty-note { color: var(--muted); font-style: italic; }
+  .section.empty, .hero-near.empty { display: none; }
+  .hidden-by-filter { display: none !important; }
+  .status {
+    color: var(--muted);
+    font-size: 0.92rem;
+    padding: 0.2rem 0 0.6rem;
+    display: none;
+  }
+  footer {
+    margin: 1.8rem 0 0;
+    padding: 1.3rem 0 2.4rem;
+    border-top: 1px solid var(--line);
+    color: var(--muted);
+    font-size: 0.9rem;
+  }
+  footer p { margin: 0 0 0.6rem; }
+</style>
+</head>
+<body>
+  <header class="top">
+    <div class="wrap">
+      <div class="hero">
+        <p class="kicker">BigCard · Governador Valadares</p>
+        <h1>Onde usar o vale-refeição</h1>
+        <p class="sub">102 estabelecimentos da lista oficial, organizados para ficar fácil de ler no celular.</p>
+      </div>
+      <div class="tools">
+        <label class="sr" for="q" style="position:absolute;left:-9999px">Buscar por nome ou endereço</label>
+        <input class="search" id="q" type="search" placeholder="Buscar por nome ou endereço" autocomplete="off">
+        <label class="toggle">
+          <input type="checkbox" id="nearOnly">
+          Só perto do trabalho (até 1 km, distância confirmada)
+        </label>
+      </div>
+      <nav class="cats" aria-label="Seções">
+        <a href="#perto">Perto do trabalho <strong>5</strong></a>
+<a href="#restaurantes">Restaurantes <strong>3</strong></a>
+<a href="#lanchonetes">Lanchonetes e padarias <strong>14</strong></a>
+<a href="#supermercados">Supermercados e mercearias <strong>51</strong></a>
+<a href="#farmacias">Farmácias <strong>33</strong></a>
+<a href="#outros">Outros <strong>1</strong></a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <p class="status" id="status"></p>
+
+    <section class="section hero-near" id="perto">
+      <h2>Perto do trabalho</h2>
+      <p class="lede">A partir de R. Bárbara Heliodora, 399 — Centro, Governador Valadares. Distâncias em linha reta, aproximadas. “Perto” significa até cerca de 1 km a pé, só quando o número do endereço pôde ser localizado no mapa.</p>
+      <h3 class="subhead">Restaurantes <span class="count">1</span></h3>
+      <div class="grid" id="near-rest">
+        
+<article class="card" id="p-boutique-do-sabor-rua-pecanha-587" data-search="boutique do sabor  rua pecanha, 587" data-perto="1" data-cat="restaurantes">
+  <div class="card-top">
+    <h3>Boutique do Sabor</h3>
+    <span class="badge perto">Perto do trabalho</span>
+  </div>
+  
+  <p class="addr">Rua Peçanha, 587</p>
+  <div class="dist">~137 m · ~2 min a pé</div>
+  <div class="actions"><a class="btn call" href="tel:+553332715366">Ligar (33) 3271-5366</a><a class="btn maps" href="https://www.google.com/maps/search/?api=1&amp;query=Rua+Pe%C3%A7anha%2C+587%2C+Governador+Valadares%2C+MG" target="_blank" rel="noopener">Ver no mapa</a></div>
+</article>
+      </div>
+      <h3 class="subhead">Lanchonetes, padarias e cafés <span class="count">4</span></h3>
+      <div class="grid" id="near-lanches">
+        
+<article class="card" id="p-cafe-sabores-rua-barao-do-rio-branco-432" data-search="cafe sabores  rua barao do rio branco, 432" data-perto="1" data-cat="lanchonetes">
+  <div class="card-top">
+    <h3>Café Sabores</h3>
+    <span class="badge perto">Perto do trabalho</span><span class="badge delivery">Delivery</span>
+  </div>
+  
+  <p class="addr">Rua Barão do Rio Branco, 432</p>
+  <div class="dist">~191 m · ~2 min a pé <span class="approx">aprox.</span></div>
+  <div class="actions"><a class="btn call" href="tel:+5533987592416">Ligar (33) 98759-2416</a><a class="btn maps" href="https://www.google.com/maps/search/?api=1&amp;query=Rua+Bar%C3%A3o+do+Rio+Branco%2C+432%2C+Governador+Valadares%2C+MG" target="_blank" rel="noopener">Ver no mapa</a></div>
+</article>
+
+<article class="card" id="p-nutri-sucos-avenida-minas-gerais-675-loja-02" data-search="nutri sucos  avenida minas gerais, 675 - loja 02" data-perto="1" data-cat="lanchonetes">
+  <div class="card-top">
+    <h3>Nutri Sucos</h3>
+    <span class="badge perto">Perto do trabalho</span><span class="badge delivery">Delivery</span>
+  </div>
+  
+  <p class="addr">Avenida Minas Gerais, 675 - loja 02</p>
+  <div class="dist">~218 m · ~3 min a pé <span class="approx">aprox.</span></div>
+  <div class="actions"><a class="btn call" href="tel:+553332764448">Ligar (33) 3276-4448</a><a class="btn maps" href="https://www.google.com/maps/search/?api=1&amp;query=Avenida+Minas+Gerais%2C+675+-+loja+02%2C+Governador+Valadares%2C+MG" target="_blank" rel="noopener">Ver no mapa</a></div>
+</article>
+
+<article class="card" id="p-padaria-guanabara-iii-avenida-sete-de-setembro-2717" data-search="padaria guanabara iii  avenida sete de setembro, 2717" data-perto="1" data-cat="lanchonetes">
+  <div class="card-top">
+    <h3>Padaria Guanabara III</h3>
+    <span class="badge perto">Perto do trabalho</span>
+  </div>
+  
+  <p class="addr">Avenida Sete de Setembro, 2717</p>
+  <div class="dist">~357 m · ~4 min a pé <span class="approx">aprox.</span></div>
+  <div class="actions"><a class="btn call" href="tel:+553332038896">Ligar (33) 3203-8896</a><a class="btn maps" href="https://www.google.com/maps/search/?api=1&amp;query=Avenida+Sete+de+Setembro%2C+2717%2C+Governador+Valadares%2C+MG" target="_blank" rel="noopener">Ver no mapa</a></div>
+</article>
+
+<article class="card" id="p-padaria-guanabara-rua-afonso-pena-1981" data-search="padaria guanabara  rua afonso pena, 1981" data-perto="1" data-cat="lanchonetes">
+  <div class="card-top">
+    <h3>Padaria Guanabara</h3>
+    <span class="badge perto">Perto do trabalho</span><span class="badge delivery">Delivery</span>
+  </div>
+  
+  <p class="addr">Rua Afonso Pena, 1981</p>
+  <div class="dist">~769 m · ~9 min a pé</div>
+  <div class="actions"><a class="btn call" href="tel:+553332714141">Ligar (33) 3271-4141</a><a class="btn maps" href="https://www.google.com/maps/search/?api=1&amp;query=Rua+Afonso+Pena%2C+1981%2C+Governador+Valadares%2C+MG" target="_blank" rel="noopener">Ver no mapa</a></div>
+</article>
+      </div>
+    </section>
+
+    
+<section class="section" id="restaurantes" data-sec="restaurantes">
+  <h2>Restaurantes <span class="count">3</span></h2>
+  <div class="grid">
+    
+<article class="card" id="boutique-do-sabor-rua-pecanha-587" data-search="boutique do sabor  rua pecanha, 587" data-perto="1" data-cat="restaurantes">
+  <div class="card-top">
+    <h3>Boutique do Sabor</h3>
+    <span class="badge perto">Perto do trabalho</span>
+  </div>
+  
+  <p class="addr">Rua Peçanha, 587</p>
+  <div class="dist">~137 m · ~2 min a pé</div>
+  <div class="actions"><a class="btn call" href="tel:+553332715366">Ligar (33) 3271-5366</a><a class="btn maps" href="https://www.google.com/maps/search/?api=1&amp;query=Rua+Pe%C3%A7anha%2C+587%2C+Governador+Valadares%2C+MG" target="_blank" rel="noopener">Ver no mapa</a></div>
+</article>
+
+<article class="card" id="assim-assado-bar-e-churrascari-avenida-rio-doce-2503" data-search="assim assado bar e churrascari  avenida rio doce, 2503" data-perto="0" data-cat="restaurantes">
+  <div class="card-top">
+    <h3>Assim Assado Bar e Churrascari</h3>
+    
+  </div>
+  
+  <p class="addr">Avenida Rio Doce, 2503</p>
+  <div class="dist">~2,2 km · ~27 min a pé <span class="approx">aprox.</span></div>
+  <div class="actions"><a class="btn call" href="tel:+5533991913610">Ligar (33) 99191-3610</a><a class="btn maps" href="https://www.google.com/maps/search/?api=1&amp;query=Avenida+Rio+Doce%2C+2503%2C+Governador+Valadares%2C+MG" target="_blank" rel="noopener">Ver no mapa</a></div>
+</article>
+
+<article class="card" id="restaurante-sabor-paladar-rua-alta-do-contorno-624" data-search="restaurante sabor paladar  rua alta do contorno, 624" data-perto="0" data-cat="restaurantes">
+  <div class="card-top">
+    <h3>Restaurante Sabor Paladar</h3>
+    
+  </div>
+  
+  <p class="addr">Rua Alta do Contorno, 624</p>
+  <div class="dist">~6,6 km · ~79 min a pé <span class="approx">aprox.</span></div>
+  <div class="actions"><a class="btn call" href="tel:+553332779955">Ligar (33) 3277-9955</a><a class="btn maps" href="https://www.google.com/maps/search/?api=1&amp;query=Rua+Alta+do+Contorno%2C+624%2C+Governador+Valadares%2C+MG" target="_blank" rel="noopener">Ver no mapa</a></div>
+</article>
+  </div>
+</section>
+<section class="section" id="lanchonetes" data-sec="lanchonetes">
+  <h2>Lanchonetes, padarias e cafés <span class="count">14</span></h2>
+  <div class="grid">
+    
+<article class="card" id="cafe-sabores-rua-barao-do-rio-branco-432" data-search="cafe sabores  rua barao do rio branco, 432" data-perto="1" data-cat="lanchonetes">
+  <div class="card-top">
+    <h3>Café Sabores</h3>
+    <span class="badge perto">Perto do trabalho</span><span class="badge delivery">Delivery</span>
+  </div>
+  
+  <p class="addr">Rua Barão do Rio Branco, 432</p>
+  <div class="dist">~191 m · ~2 min a pé <span class="approx">aprox.</span></div>
+  <div class="actions"><a class="btn call" href="tel:+5533987592416">Ligar (33) 98759-2416</a><a class="btn maps" href="https://www.google.com/maps/search/?api=1&amp;query=Rua+Bar%C3%A3o+do+Rio+Branco%2C+432%2C+Governador+Valadares%2C+MG" target="_blank" rel="noopener">Ver no mapa</a></div>
+</article>
+
+<article class="card" id="nutri-sucos-avenida-minas-gerais-675-loja-02" data-search="nutri sucos  avenida minas gerais, 675 - loja 02" data-perto="1" data-cat="lanchonetes">
+  <div class="card-top">
+    <h3>Nutri Sucos</h3>
+    <span class="badge perto">Perto do trabalho</span><span class="badge delivery">Delivery</span>
+  </div>
+  
+  <p class="addr">Avenida Minas Gerais, 675 - loja 02</p>
+  <div class="dist">~218 m · ~3 min a pé <span class="approx">aprox.</span></div>
+  <div class="actions"><a class="btn call" href="tel:+553332764448">Ligar (33) 3276-4448</a><a class="btn maps" href="https://www.google.com/maps/search/?api=1&amp;query=Avenida+Minas+Gerais%2C+675+-+loja+02%2C+Governador+Valadares%2C+MG" target="_blank" rel="noopener">Ver no mapa</a></div>
+</article>
+
+<article class="card" id="padaria-guanabara-iii-avenida-sete-de-setembro-2717" data-search="padaria guanabara iii  avenida sete de setembro, 2717" data-perto="1" data-cat="lanchonetes">
+  <div class="card-top">
+    <h3>Padaria Guanabara III</h3>
+    <span class="badge perto">Perto do trabalho</span>
+  </div>
+  
+  <p class="addr">Avenida Sete de Setembro, 2717</p>
+  <div class="dist">~357 m · ~4 min a pé <span class="approx">aprox.</span></div>
+  <div class="actions"><a class="btn call" href="tel:+553332038896">Ligar (33) 3203-8896</a><a class="btn maps" href="https://www.google.com/maps/search/?api=1&amp;query=Avenida+Sete+de+Setembro%2C+2717%2C+Governador+Valadares%2C+MG" target="_blank" rel="noopener">Ver no mapa</a></div>
+</article>
+
+<article class="card" id="padaria-guanabara-rua-afonso-pena-1981" data-search="padaria guanabara  rua afonso pena, 1981" data-perto="1" data-cat="lanchonetes">
+  <div class="card-top">
+    <h3>Padaria Guanabara</h3>
+    <span class="badge perto">Perto do trabalho</span><span class="badge delivery">Delivery</span>
+  </div>
+  
+  <p class="addr">Rua Afonso Pena, 1981</p>
+  <div class="dist">~769 m · ~9 min a pé</div>
+  <div class="actions"><a class="btn call" href="tel:+553332714141">Ligar (33) 3271-4141</a><a class="btn maps" href="https://www.google.com/maps/search/?api=1&amp;query=Rua+Afonso+Pena%2C+1981%2C+Governador+Valadares%2C+MG" target="_blank" rel="noopener">Ver no mapa</a></div>
+</article>
+
+<article class="card" id="panificadora-metzker-rua-aluizio-pereira-esteves-293" data-search="panificadora metzker  rua aluizio pereira esteves, 293" data-perto="0" data-cat="lanchonetes">
+  <div class="card-top">
+    <h3>Panificadora Metzker</h3>
+    
+  </div>
+  
+  <p class="addr">Rua Aluízio Pereira Esteves, 293</p>
+  <div class="dist">~1,8 km · ~21 min a pé <span class="approx">aprox.</span></div>
+  <div class="actions"><a class="btn call" href="tel:+5533991760596">Ligar (33) 99176-0596</a><a class="btn maps" href="https://www.google.com/maps/search/?api=1&amp;query=Rua+Alu%C3%ADzio+Pereira+Esteves%2C+293%2C+Governador+Valadares%2C+MG" target="_blank" rel="noopener">Ver no mapa</a></div>
+</article>
+
+<article class="card" id="monpane-avenida-lisboa-875" data-search="monpane  avenida lisboa, 875" data-perto="0" data-cat="lanchonetes">
+  <div class="card-top">
+    <h3>Monpane</h3>
+    
+  </div>
+  
+  <p class="addr">Avenida Lisboa, 875</p>
+  <div class="dist">~1,9 km · ~22 min a pé <span class="approx">aprox.</span></div>
+  <div class="actions"><a class="btn call" href="tel:+5533999960000">Ligar (33) 99996-0000</a><a class="btn maps" href="https://www.google.com/maps/search/?api=1&amp;query=Avenida+Lisboa%2C+875%2C+Governador+Valadares%2C+MG" target="_blank" rel="noopener">Ver no mapa</a></div>
+</article>
+
+<article class="card" id="monpane-avenida-ouro-preto-18" data-search="monpane  avenida ouro preto, 18" data-perto="0" data-cat="lanchonetes">
+  <div class="card-top">
+    <h3>Monpane</h3>
+    <span class="badge delivery">Delivery</span>
+  </div>
+  
+  <p class="addr">Avenida Ouro Preto, 18</p>
+  <div class="dist">~1,9 km · ~23 min a pé <span class="approx">aprox.</span></div>
+  <div class="actions"><a class="btn call" href="tel:+553332134000">Ligar (33) 3213-4000</a><a class="btn maps" href="https://www.google.com/maps/search/?api=1&amp;query=Avenida+Ouro+Preto%2C+18%2C+Governador+Valadares%2C+MG" target="_blank" rel="noopener">Ver no mapa</a></div>
+</article>
+
+<article class="card" id="panificadora-sao-pedro-rua-israel-pinheiro-470" data-search="panificadora sao pedro  rua israel pinheiro, 470" data-perto="0" data-cat="lanchonetes">
+  <div class="card-top">
+    <h3>Panificadora São Pedro</h3>
+    
+  </div>
+  
+  <p class="addr">Rua Israel Pinheiro, 470</p>
+  <div class="dist">~3,3 km · ~39 min a pé <span class="approx">aprox.</span></div>
+  <div class="actions"><a class="btn call" href="tel:+5533988369457">Ligar (33) 98836-9457</a><a class="btn maps" href="https://www.google.com/maps/search/?api=1&amp;query=Rua+Israel+Pinheiro%2C+470%2C+Governador+Valadares%2C+MG" target="_blank" rel="noopener">Ver no mapa</a></div>
+</article>
+
+<article class="card" id="panificadora-vila-rica-rua-da-justica-675" data-search="panificadora vila rica  rua da justica, 675" data-perto="0" data-cat="lanchonetes">
+  <div class="card-top">
+    <h3>Panificadora Vila Rica</h3>
+    
+  </div>
+  
+  <p class="addr">Rua da Justiça, 675</p>
+  <div class="dist">~3,4 km · ~41 min a pé <span class="approx">aprox.</span></div>
+  <div class="actions"><a class="btn call" href="tel:+5533999898573">Ligar (33) 99989-8573</a><a class="btn maps" href="https://www.google.com/maps/search/?api=1&amp;query=Rua+da+Justi%C3%A7a%2C+675%2C+Governador+Valadares%2C+MG" target="_blank" rel="noopener">Ver no mapa</a></div>
+</article>
+
+<article class="card" id="tutti-pane-rua-gilson-mota-149" data-search="tutti pane  rua gilson mota, 149" data-perto="0" data-cat="lanchonetes">
+  <div class="card-top">
+    <h3>Tutti Pane</h3>
+    
+  </div>
+  
+  <p class="addr">Rua Gilson Mota, 149</p>
+  <div class="dist">~3,8 km · ~45 min a pé <span class="approx">aprox.</span></div>
+  <div class="actions"><a class="btn call" href="tel:+5533988864535">Ligar (33) 98886-4535</a><a class="btn maps" href="https://www.google.com/maps/search/?api=1&amp;query=Rua+Gilson+Mota%2C+149%2C+Governador+Valadares%2C+MG" target="_blank" rel="noopener">Ver no mapa</a></div>
+</article>
+
+<article class="card" id="cantinho-da-maria-padaria-rua-cacique-112" data-search="cantinho da maria padaria  rua cacique, 112" data-perto="0" data-cat="lanchonetes">
+  <div class="card-top">
+    <h3>Cantinho da Maria Padaria</h3>
+    
+  </div>
+  
+  <p class="addr">Rua Cacique, 112</p>
+  <div class="dist unknown">Distância não confirmada</div>
+  <div class="actions"><span class="btn disabled">Tel. (33) 12345-6789</span><a class="btn maps" href="https://www.google.com/maps/search/?api=1&amp;query=Rua+Cacique%2C+112%2C+Governador+Valadares%2C+MG" target="_blank" rel="noopener">Ver no mapa</a></div>
+</article>
+
+<article class="card" id="granpane-padaria-avenida-presidente-tancredo-neves-776-fundos" data-search="granpane padaria  avenida presidente tancredo neves, 776 fundos" data-perto="0" data-cat="lanchonetes">
+  <div class="card-top">
+    <h3>Granpane Padaria</h3>
+    
+  </div>
+  
+  <p class="addr">Avenida Presidente Tancredo Neves, 776 fundos</p>
+  <div class="dist unknown">Distância não confirmada</div>
+  <div class="actions"><a class="btn call" href="tel:+553332750327">Ligar (33) 3275-0327</a><a class="btn maps" href="https://www.google.com/maps/search/?api=1&amp;query=Avenida+Presidente+Tancredo+Neves%2C+776+fundos%2C+Governador+Valadares%2C+MG" target="_blank" rel="noopener">Ver no mapa</a></div>
+</article>
+
+<article class="card" id="padaria-super-pao-rua-g-47" data-search="padaria super pao  rua g, 47" data-perto="0" data-cat="lanchonetes">
+  <div class="card-top">
+    <h3>Padaria Super Pão</h3>
+    
+  </div>
+  
+  <p class="addr">Rua G, 47</p>
+  <div class="dist unknown">Distância não confirmada</div>
+  <div class="actions"><a class="btn call" href="tel:+5533988482360">Ligar (33) 98848-2360</a><a class="btn maps" href="https://www.google.com/maps/search/?api=1&amp;query=Rua+G%2C+47%2C+Governador+Valadares%2C+MG" target="_blank" rel="noopener">Ver no mapa</a></div>
+</article>
+
+<article class="card" id="panificacao-betel-rua-teofilo-otoni-463" data-search="panificacao betel  rua teofilo otoni, 463" data-perto="0" data-cat="lanchonetes">
+  <div class="card-top">
+    <h3>Panificação Betel</h3>
+    
+  </div>
+  
+  <p class="addr">Rua Teófilo Otoni, 463</p>
+  <div class="dist unknown">Distância não confirmada</div>
+  <div class="actions"><a class="btn call" href="tel:+553332714677">Ligar (33) 3271-4677</a><a class="btn maps" href="https://www.google.com/maps/search/?api=1&amp;query=Rua+Te%C3%B3filo+Otoni%2C+463%2C+Governador+Valadares%2C+MG" target="_blank" rel="noopener">Ver no mapa</a></div>
+</article>
+  </div>
+</section>
+<section class="section" id="supermercados" data-sec="supermercados">
+  <h2>Supermercados, mercearias e açougues <span class="count">51</span></h2>
+  <div class="grid">
+    
+<article class="card" id="supermercado-coelho-diniz-06-rua-israel-pinheiro-2300" data-search="supermercado coelho diniz 06  rua israel pinheiro, 2300" data-perto="1" data-cat="supermercados">
+  <div class="card-top">
+    <h3>Supermercado Coelho Diniz 06</h3>
+    <span class="badge perto">Perto do trabalho</span>
+  </div>
+  
+  <p class="addr">Rua Israel Pinheiro, 2300</p>
+  <div class="dist">~293 m · ~4 min a pé</div>
+  <div class="actions"><a class="btn call" href="tel:+553332796104">Ligar (33) 3279-6104</a><a class="btn maps" href="https://www.google.com/maps/search/?api=1&amp;query=Rua+Israel+Pinheiro%2C+2300%2C+Governador+Valadares%2C+MG" target="_blank" rel="noopener">Ver no mapa</a></div>
+</article>
+
+<article class="card" id="mineirao-avenida-sete-de-setembro-3500-loja-anc-c" data-search="mineirao  avenida sete de setembro, 3500 - loja anc c" data-perto="1" data-cat="supermercados">
+  <div class="card-top">
+    <h3>Mineirão</h3>
+    <span class="badge perto">Perto do trabalho</span>
+  </div>
+  
+  <p class="addr">Avenida Sete de Setembro, 3500 - loja anc C</p>
+  <div class="dist">~741 m · ~9 min a pé</div>
+  <div class="actions"><a class="btn call" href="tel:+553332724216">Ligar (33) 3272-4216</a><a class="btn maps" href="https://www.google.com/maps/search/?api=1&amp;query=Avenida+Sete+de+Setembro%2C+3500+-+loja+anc+C%2C+Governador+Valadares%2C+MG" target="_blank" rel="noopener">Ver no mapa</a></div>
+</article>
+
+<article class="card" id="supermercados-bh-avenida-sete-de-setembro-3500" data-search="supermercados bh  avenida sete de setembro, 3500" data-perto="1" data-cat="supermercados">
+  <div class="card-top">
+    <h3>Supermercados BH</h3>
+    <span class="badge perto">Perto do trabalho</span>
+  </div>
+  
+  <p class="addr">Avenida Sete de Setembro, 3500</p>
+  <div class="dist">~741 m · ~9 min a pé</div>
+  <div class="actions"><a class="btn call" href="tel:+553136381467">Ligar (31) 3638-1467</a><a class="btn maps" href="https://www.google.com/maps/search/?api=1&amp;query=Avenida+Sete+de+Setembro%2C+3500%2C+Governador+Valadares%2C+MG" target="_blank" rel="noopener">Ver no mapa</a></div>
+</article>
+
+<article class="card" id="acougue-caldeirao-da-carne-rua-israel-pinheiro-lj-84-mercado-municipal" data-search="acougue caldeirao da carne  rua israel pinheiro, lj 84 - mercado municipal" data-perto="1" data-cat="supermercados">
+  <div class="card-top">
+    <h3>Açougue Caldeirão da Carne</h3>
+    <span class="badge perto">Perto do trabalho</span>
+  </div>
+  
+  <p class="addr">Rua Israel Pinheiro, LJ 84 - Mercado Municipal</p>
+  <div class="dist">~772 m · ~9 min a pé</div>
+  <div class="actions"><a class="btn call" href="tel:+553332211857">Ligar (33) 3221-1857</a><a class="btn maps" href="https://www.google.com/maps/search/?api=1&amp;query=Rua+Israel+Pinheiro%2C+LJ+84+-+Mercado+Municipal%2C+Governador+Valadares%2C+MG" target="_blank" rel="noopener">Ver no mapa</a></div>
+</article>
+
+<article class="card" id="jandaia-frutas-rua-israel-pinheiro-sn-loja-54-merc-munic" data-search="jandaia frutas  rua israel pinheiro, sn - loja 54 - merc. munic." data-perto="1" data-cat="supermercados">
+  <div class="card-top">
+    <h3>Jandaia Frutas</h3>
+    <span class="badge perto">Perto do trabalho</span>
+  </div>
+  
+  <p class="addr">Rua Israel Pinheiro, SN - loja 54 - Merc. Munic.</p>
+  <div class="dist">~772 m · ~9 min a pé</div>
+  <div class="actions"><a class="btn call" href="tel:+553332755800">Ligar (33) 3275-5800</a><a class="btn maps" href="https://www.google.com/maps/search/?api=1&amp;query=Rua+Israel+Pinheiro%2C+SN+-+loja+54+-+Merc.+Munic.%2C+Governador+Valadares%2C+MG" target="_blank" rel="noopener">Ver no mapa</a></div>
+</article>
+
+<article class="card" id="supermercado-coelho-diniz-01-rua-marechal-floriano-1495" data-search="supermercado coelho diniz 01  rua marechal floriano, 1495" data-perto="1" data-cat="supermercados">
+  <div class="card-top">
+    <h3>Supermercado Coelho Diniz 01</h3>
+    <span class="badge perto">Perto do trabalho</span>
+  </div>
+  
+  <p class="addr">Rua Marechal Floriano, 1495</p>
+  <div class="dist">~817 m · ~10 min a pé <span class="approx">aprox.</span></div>
+  <div class="actions"><a class="btn call" href="tel:+553332796106">Ligar (33) 3279-6106</a><a class="btn maps" href="https://www.google.com/maps/search/?api=1&amp;query=Rua+Marechal+Floriano%2C+1495%2C+Governador+Valadares%2C+MG" target="_blank" rel="noopener">Ver no mapa</a></div>
+</article>
+
+<article class="card" id="atacaforte-rua-barbara-heliodora-1399" data-search="atacaforte  rua barbara heliodora, 1399" data-perto="1" data-cat="supermercados">
+  <div class="card-top">
+    <h3>Atacaforte</h3>
+    <span class="badge perto">Perto do trabalho</span>
+  </div>
+  
+  <p class="addr">Rua Bárbara Heliodora, 1399</p>
+  <div class="dist">~903 m · ~11 min a pé <span class="approx">aprox.</span></div>
+  <div class="actions"><a class="btn call" href="tel:+553332135428">Ligar (33) 3213-5428</a><a class="btn maps" href="https://www.google.com/maps/search/?api=1&amp;query=Rua+B%C3%A1rbara+Heliodora%2C+1399%2C+Governador+Valadares%2C+MG" target="_blank" rel="noopener">Ver no mapa</a></div>
+</article>
+
+<article class="card" id="supermercado-coelho-diniz-03-avenida-minas-gerais-1568" data-search="supermercado coelho diniz 03  avenida minas gerais, 1568" data-perto="0" data-cat="supermercados">
+  <div class="card-top">
+    <h3>Supermercado Coelho Diniz 03</h3>
+    
+  </div>
+  
+  <p class="addr">Avenida Minas Gerais, 1568</p>
+  <div class="dist">~1,1 km · ~13 min a pé <span class="approx">aprox.</span></div>
+  <div class="actions"><a class="btn call" href="tel:+553332796400">Ligar (33) 3279-6400</a><a class="btn maps" href="https://www.google.com/maps/search/?api=1&amp;query=Avenida+Minas+Gerais%2C+1568%2C+Governador+Valadares%2C+MG" target="_blank" rel="noopener">Ver no mapa</a></div>
+</article>
+
+<article class="card" id="supermercado-coelho-diniz-02-rua-israel-pinheiro-1104" data-search="supermercado coelho diniz 02  rua israel pinheiro, 1104" data-perto="0" data-cat="supermercados">
+  <div class="card-top">
+    <h3>Supermercado Coelho Diniz 02</h3>
+    
+  </div>
+  
+  <p class="addr">Rua Israel Pinheiro, 1104</p>
+  <div class="dist">~1,6 km · ~19 min a pé <span class="approx">aprox.</span></div>
+  <div class="actions"><a class="btn call" href="tel:+553332796151">Ligar (33) 3279-6151</a><a class="btn maps" href="https://www.google.com/maps/search/?api=1&amp;query=Rua+Israel+Pinheiro%2C+1104%2C+Governador+Valadares%2C+MG" target="_blank" rel="noopener">Ver no mapa</a></div>
+</article>
+
+<article class="card" id="supermercado-coelho-diniz-18-avenida-piracicaba-230" data-search="supermercado coelho diniz 18  avenida piracicaba, 230" data-perto="0" data-cat="supermercados">
+  <div class="card-top">
+    <h3>Supermercado Coelho Diniz 18</h3>
+    
+  </div>
+  
+  <p class="addr">Avenida Piracicaba, 230</p>
+  <div class="dist">~2,0 km · ~24 min a pé <span class="approx">aprox.</span></div>
+  <div class="actions"><a class="btn call" href="tel:+553332129450">Ligar (33) 3212-9450</a><a class="btn maps" href="https://www.google.com/maps/search/?api=1&amp;query=Avenida+Piracicaba%2C+230%2C+Governador+Valadares%2C+MG" target="_blank" rel="noopener">Ver no mapa</a></div>
+</article>
+
+<article class="card" id="supermercado-rio-doce-rua-pedro-lessa-533" data-search="supermercado rio doce  rua pedro lessa, 533" data-perto="0" data-cat="supermercados">
+  <div class="card-top">
+    <h3>Supermercado Rio Doce</h3>
+    
+  </div>
+  
+  <p class="addr">Rua Pedro Lessa, 533</p>
+  <div class="dist">~2,0 km · ~24 min a pé <span class="approx">aprox.</span></div>
+  <div class="actions"><a class="btn call" href="tel:+553332213567">Ligar (33) 3221-3567</a><a class="btn maps" href="https://www.google.com/maps/search/?api=1&amp;query=Rua+Pedro+Lessa%2C+533%2C+Governador+Valadares%2C+MG" target="_blank" rel="noopener">Ver no mapa</a></div>
+</article>
+
+<article class="card" id="mart-minas-avenida-jk-3519" data-search="mart minas  avenida jk, 3519" data-perto="0" data-cat="supermercados">
+  <div class="card-top">
+    <h3>Mart Minas</h3>
+    
+  </div>
+  
+  <p class="addr">Avenida JK, 3519</p>
+  <div class="dist">~2,2 km · ~26 min a pé <span class="approx">aprox.</span></div>
+  <div class="actions"><a class="btn call" href="tel:+553135144372">Ligar (31) 3514-4372</a><a class="btn maps" href="https://www.google.com/maps/search/?api=1&amp;query=Avenida+JK%2C+3519%2C+Governador+Valadares%2C+MG" target="_blank" rel="noopener">Ver no mapa</a></div>
+</article>
+
+<article class="card" id="big-mais-supermercados-rua-treze-de-maio-847" data-search="big mais supermercados  rua treze de maio, 847" data-perto="0" data-cat="supermercados">
+  <div class="card-top">
+    <h3>Big Mais Supermercados</h3>
+    
+  </div>
+  
+  <p class="addr">Rua Treze de Maio, 847</p>
+  <div class="dist">~2,2 km · ~27 min a pé <span class="approx">aprox.</span></div>
+  <div class="actions"><a class="btn call" href="tel:+553332127550">Ligar (33) 3212-7550</a><a class="btn maps" href="https://www.google.com/maps/search/?api=1&amp;query=Rua+Treze+de+Maio%2C+847%2C+Governador+Valadares%2C+MG" target="_blank" rel="noopener">Ver no mapa</a></div>
+</article>
+
+<article class="card" id="juvenal-supermercado-rua-miguel-fernandes-dos-santos-398" data-search="juvenal supermercado  rua miguel fernandes dos santos, 398" data-perto="0" data-cat="supermercados">
+  <div class="card-top">
+    <h3>Juvenal Supermercado</h3>
+    
+  </div>
+  
+  <p class="addr">Rua Miguel Fernandes dos Santos, 398</p>
+  <div class="dist">~2,4 km · ~29 min a pé <span class="approx">aprox.</span></div>
+  <div class="actions"><a class="btn call" href="tel:+553332721053">Ligar (33) 3272-1053</a><a class="btn maps" href="https://www.google.com/maps/search/?api=1&amp;query=Rua+Miguel+Fernandes+dos+Santos%2C+398%2C+Governador+Valadares%2C+MG" target="_blank" rel="noopener">Ver no mapa</a></div>
+</article>
+
+<article class="card" id="acougue-sao-paulo-rua-lincon-byrro-1881" data-search="acougue sao paulo  rua lincoln byrro, 1881" data-perto="0" data-cat="supermercados">
+  <div class="card-top">
+    <h3>Açougue São Paulo</h3>
+    
+  </div>
+  
+  <p class="addr">Rua Lincoln Byrro, 1881</p>
+  <div class="dist">~2,5 km · ~30 min a pé <span class="approx">aprox.</span></div>
+  <div class="actions"><a class="btn call" href="tel:+553332212901">Ligar (33) 3221-2901</a><a class="btn maps" href="https://www.google.com/maps/search/?api=1&amp;query=Rua+Lincoln+Byrro%2C+1881%2C+Governador+Valadares%2C+MG" target="_blank" rel="noopener">Ver no mapa</a></div>
+</article>
+
+<article class="card" id="big-mais-supermercados-rua-jose-ivair-ferreira-mattos-665" data-search="big mais supermercados  rua jose ivair ferreira mattos, 665" data-perto="0" data-cat="supermercados">
+  <div class="card-top">
+    <h3>Big Mais Supermercados</h3>
+    
+  </div>
+  
+  <p class="addr">Rua José Ivair Ferreira Mattos, 665</p>
+  <div class="dist">~2,5 km · ~30 min a pé <span class="approx">aprox.</span></div>
+  <div class="actions"><a class="btn call" href="tel:+553332780080">Ligar (33) 3278-0080</a><a class="btn maps" href="https://www.google.com/maps/search/?api=1&amp;query=Rua+Jos%C3%A9+Ivair+Ferreira+Mattos%2C+665%2C+Governador+Valadares%2C+MG" target="_blank" rel="noopener">Ver no mapa</a></div>
+</article>
+
+<article class="card" id="big-mais-supermercados-rua-israel-pinheiro-963" data-search="big mais supermercados  rua israel pinheiro, 963" data-perto="0" data-cat="supermercados">
+  <div class="card-top">
+    <h3>Big Mais Supermercados</h3>
+    
+  </div>
+  
+  <p class="addr">Rua Israel Pinheiro, 963</p>
+  <div class="dist">~2,9 km · ~35 min a pé <span class="approx">aprox.</span></div>
+  <div class="actions"><a class="btn call" href="tel:+553332127550">Ligar (33) 3212-7550</a><a class="btn maps" href="https://www.google.com/maps/search/?api=1&amp;query=Rua+Israel+Pinheiro%2C+963%2C+Governador+Valadares%2C+MG" target="_blank" rel="noopener">Ver no mapa</a></div>
+</article>
+
+<article class="card" id="big-mais-supermercados-avenida-rio-bahia-1230" data-search="big mais supermercados  avenida rio bahia, 1230" data-perto="0" data-cat="supermercados">
+  <div class="card-top">
+    <h3>Big Mais Supermercados</h3>
+    
+  </div>
+  
+  <p class="addr">Avenida Rio Bahia, 1230</p>
+  <div class="dist">~3,1 km · ~37 min a pé <span class="approx">aprox.</span></div>
+  <div class="actions"><a class="btn call" href="tel:+553332723500">Ligar (33) 3272-3500</a><a class="btn maps" href="https://www.google.com/maps/search/?api=1&amp;query=Avenida+Rio+Bahia%2C+1230%2C+Governador+Valadares%2C+MG" target="_blank" rel="noopener">Ver no mapa</a></div>
+</article>
+
+<article class="card" id="supermercado-coelho-diniz-05-rua-do-progresso-40" data-search="supermercado coelho diniz 05  rua do progresso, 40" data-perto="0" data-cat="supermercados">
+  <div class="card-top">
+    <h3>Supermercado Coelho Diniz 05</h3>
+    
+  </div>
+  
+  <p class="addr">Rua do Progresso, 40</p>
+  <div class="dist">~3,1 km · ~37 min a pé <span class="approx">aprox.</span></div>
+  <div class="actions"><a class="btn call" href="tel:+553332796450">Ligar (33) 3279-6450</a><a class="btn maps" href="https://www.google.com/maps/search/?api=1&amp;query=Rua+do+Progresso%2C+40%2C+Governador+Valadares%2C+MG" target="_blank" rel="noopener">Ver no mapa</a></div>
+</article>
+
+<article class="card" id="essencial-minimarket-avenida-doutor-luiz-de-sousa-lima-173" data-search="essencial minimarket  avenida doutor luiz de sousa lima, 173" data-perto="0" data-cat="supermercados">
+  <div class="card-top">
+    <h3>Essencial Minimarket</h3>
+    
+  </div>
+  
+  <p class="addr">Avenida Doutor Luiz de Sousa Lima, 173</p>
+  <div class="dist">~3,1 km · ~38 min a pé <span class="approx">aprox.</span></div>
+  <div class="actions"><a class="btn call" href="tel:+5533991915832">Ligar (33) 99191-5832</a><a class="btn maps" href="https://www.google.com/maps/search/?api=1&amp;query=Avenida+Doutor+Luiz+de+Sousa+Lima%2C+173%2C+Governador+Valadares%2C+MG" target="_blank" rel="noopener">Ver no mapa</a></div>
+</article>
+
+<article class="card" id="supermercado-coelho-diniz-15-avenida-jk-1950" data-search="supermercado coelho diniz 15  avenida jk, 1950" data-perto="0" data-cat="supermercados">
+  <div class="card-top">
+    <h3>Supermercado Coelho Diniz 15</h3>
+    
+  </div>
+  
+  <p class="addr">Avenida JK, 1950</p>
+  <div class="dist">~3,2 km · ~38 min a pé <span class="approx">aprox.</span></div>
+  <div class="actions"><a class="btn call" href="tel:+553332135900">Ligar (33) 3213-5900</a><a class="btn maps" href="https://www.google.com/maps/search/?api=1&amp;query=Avenida+JK%2C+1950%2C+Governador+Valadares%2C+MG" target="_blank" rel="noopener">Ver no mapa</a></div>
+</article>
+
+<article class="card" id="acougue-dois-irmaos-avenida-engenheiro-humberto-tavares-das-chagas-491" data-search="acougue dois irmaos  avenida engenheiro humberto tavares das chagas, 491" data-perto="0" data-cat="supermercados">
+  <div class="card-top">
+    <h3>Açougue Dois Irmãos</h3>
+    
+  </div>
+  
+  <p class="addr">Avenida Engenheiro Humberto Tavares das Chagas, 491</p>
+  <div class="dist">~3,4 km · ~40 min a pé <span class="approx">aprox.</span></div>
+  <div class="actions"><a class="btn call" href="tel:+553332762505">Ligar (33) 3276-2505</a><a class="btn maps" href="https://www.google.com/maps/search/?api=1&amp;query=Avenida+Engenheiro+Humberto+Tavares+das+Chagas%2C+491%2C+Governador+Valadares%2C+MG" target="_blank" rel="noopener">Ver no mapa</a></div>
+</article>
+
+<article class="card" id="adilson-malaquias-me-avenida-coqueiral-276" data-search="adilson malaquias-me supermercado coqueiral avenida coqueiral, 276" data-perto="0" data-cat="supermercados">
+  <div class="card-top">
+    <h3>Adilson Malaquias-ME</h3>
+    <span class="badge delivery">Delivery</span>
+  </div>
+  <div class="hint">Supermercado Coqueiral</div>
+  <p class="addr">Avenida Coqueiral, 276</p>
+  <div class="dist">~3,8 km · ~45 min a pé <span class="approx">aprox.</span></div>
+  <div class="actions"><a class="btn call" href="tel:+553332213226">Ligar (33) 3221-3226</a><a class="btn maps" href="https://www.google.com/maps/search/?api=1&amp;query=Avenida+Coqueiral%2C+276%2C+Governador+Valadares%2C+MG" target="_blank" rel="noopener">Ver no mapa</a></div>
+</article>
+
+<article class="card" id="supermercado-pague-menos-rua-do-reservista-n-67-a" data-search="supermercado pague menos  rua do reservista, n 67 a" data-perto="0" data-cat="supermercados">
+  <div class="card-top">
+    <h3>Supermercado Pague Menos</h3>
+    
+  </div>
+  
+  <p class="addr">Rua do Reservista, n 67 A</p>
+  <div class="dist">~3,9 km · ~46 min a pé <span class="approx">aprox.</span></div>
+  <div class="actions"><a class="btn call" href="tel:+5533999082614">Ligar (33) 99908-2614</a><a class="btn maps" href="https://www.google.com/maps/search/?api=1&amp;query=Rua+do+Reservista%2C+n+67+A%2C+Governador+Valadares%2C+MG" target="_blank" rel="noopener">Ver no mapa</a></div>
+</article>
+
+<article class="card" id="epa-plus-rua-israel-pinheiro-3411" data-search="epa plus  rua israel pinheiro, 3411" data-perto="0" data-cat="supermercados">
+  <div class="card-top">
+    <h3>EPA Plus</h3>
+    
+  </div>
+  
+  <p class="addr">Rua Israel Pinheiro, 3411</p>
+  <div class="dist">~3,9 km · ~47 min a pé <span class="approx">aprox.</span></div>
+  <div class="actions"><a class="btn call" href="tel:+5533999477112">Ligar (33) 99947-7112</a><a class="btn maps" href="https://www.google.com/maps/search/?api=1&amp;query=Rua+Israel+Pinheiro%2C+3411%2C+Governador+Valadares%2C+MG" target="_blank" rel="noopener">Ver no mapa</a></div>
+</article>
+
+<article class="card" id="supermercados-bh-rua-israel-pinheiro-3411" data-search="supermercados bh  rua israel pinheiro, 3411" data-perto="0" data-cat="supermercados">
+  <div class="card-top">
+    <h3>Supermercados BH</h3>
+    
+  </div>
+  
+  <p class="addr">Rua Israel Pinheiro, 3411</p>
+  <div class="dist">~3,9 km · ~47 min a pé <span class="approx">aprox.</span></div>
+  <div class="actions"><a class="btn call" href="tel:+553136381467">Ligar (31) 3638-1467</a><a class="btn maps" href="https://www.google.com/maps/search/?api=1&amp;query=Rua+Israel+Pinheiro%2C+3411%2C+Governador+Valadares%2C+MG" target="_blank" rel="noopener">Ver no mapa</a></div>
+</article>
+
+<article class="card" id="varejao-sao-pedro-rua-israel-pinheiro-612" data-search="varejao sao pedro  rua israel pinheiro, 612" data-perto="0" data-cat="supermercados">
+  <div class="card-top">
+    <h3>Varejão São Pedro</h3>
+    <span class="badge delivery">Delivery</span>
+  </div>
+  
+  <p class="addr">Rua Israel Pinheiro, 612</p>
+  <div class="dist">~3,9 km · ~47 min a pé <span class="approx">aprox.</span></div>
+  <div class="actions"><a class="btn call" href="tel:+553332251206">Ligar (33) 3225-1206</a><a class="btn maps" href="https://www.google.com/maps/search/?api=1&amp;query=Rua+Israel+Pinheiro%2C+612%2C+Governador+Valadares%2C+MG" target="_blank" rel="noopener">Ver no mapa</a></div>
+</article>
+
+<article class="card" id="supermercado-costa-rua-sao-simao-337" data-search="supermercado costa  rua sao simao, 337" data-perto="0" data-cat="supermercados">
+  <div class="card-top">
+    <h3>Supermercado Costa</h3>
+    
+  </div>
+  
+  <p class="addr">Rua São Simão, 337</p>
+  <div class="dist">~4,3 km · ~51 min a pé <span class="approx">aprox.</span></div>
+  <div class="actions"><a class="btn call" href="tel:+5533999305933">Ligar (33) 99930-5933</a><a class="btn maps" href="https://www.google.com/maps/search/?api=1&amp;query=Rua+S%C3%A3o+Sim%C3%A3o%2C+337%2C+Governador+Valadares%2C+MG" target="_blank" rel="noopener">Ver no mapa</a></div>
+</article>
+
+<article class="card" id="big-mais-supermercados-rua-vale-formoso-240" data-search="big mais supermercados  rua vale formoso, 240" data-perto="0" data-cat="supermercados">
+  <div class="card-top">
+    <h3>Big Mais Supermercados</h3>
+    
+  </div>
+  
+  <p class="addr">Rua Vale Formoso, 240</p>
+  <div class="dist">~4,3 km · ~51 min a pé <span class="approx">aprox.</span></div>
+  <div class="actions"><a class="btn call" href="tel:+553332723500">Ligar (33) 3272-3500</a><a class="btn maps" href="https://www.google.com/maps/search/?api=1&amp;query=Rua+Vale+Formoso%2C+240%2C+Governador+Valadares%2C+MG" target="_blank" rel="noopener">Ver no mapa</a></div>
+</article>
+
+<article class="card" id="supermercado-coelho-diniz-10-rua-esmeralda-1845" data-search="supermercado coelho diniz 10  rua esmeralda, 1845" data-perto="0" data-cat="supermercados">
+  <div class="card-top">
+    <h3>Supermercado Coelho Diniz 10</h3>
+    
+  </div>
+  
+  <p class="addr">Rua Esmeralda, 1845</p>
+  <div class="dist">~4,6 km · ~55 min a pé <span class="approx">aprox.</span></div>
+  <div class="actions"><a class="btn call" href="tel:+553332796650">Ligar (33) 3279-6650</a><a class="btn maps" href="https://www.google.com/maps/search/?api=1&amp;query=Rua+Esmeralda%2C+1845%2C+Governador+Valadares%2C+MG" target="_blank" rel="noopener">Ver no mapa</a></div>
+</article>
+
+<article class="card" id="supermercado-oliveira-avenida-luiz-goncalves-lessa-1048" data-search="supermercado oliveira  avenida luiz goncalves lessa, 1048" data-perto="0" data-cat="supermercados">
+  <div class="card-top">
+    <h3>Supermercado Oliveira</h3>
+    
+  </div>
+  
+  <p class="addr">Avenida Luiz Gonçalves Lessa, 1048</p>
+  <div class="dist">~5,1 km · ~61 min a pé <span class="approx">aprox.</span></div>
+  <div class="actions"><a class="btn call" href="tel:+5533988067304">Ligar (33) 98806-7304</a><a class="btn maps" href="https://www.google.com/maps/search/?api=1&amp;query=Avenida+Luiz+Gon%C3%A7alves+Lessa%2C+1048%2C+Governador+Valadares%2C+MG" target="_blank" rel="noopener">Ver no mapa</a></div>
+</article>
+
+<article class="card" id="supermercados-bh-avenida-luiz-goncalves-lessa-8" data-search="supermercados bh  avenida luiz goncalves lessa, 8" data-perto="0" data-cat="supermercados">
+  <div class="card-top">
+    <h3>Supermercados BH</h3>
+    
+  </div>
+  
+  <p class="addr">Avenida Luiz Gonçalves Lessa, 8</p>
+  <div class="dist">~5,1 km · ~61 min a pé <span class="approx">aprox.</span></div>
+  <div class="actions"><a class="btn call" href="tel:+553136381467">Ligar (31) 3638-1467</a><a class="btn maps" href="https://www.google.com/maps/search/?api=1&amp;query=Avenida+Luiz+Gon%C3%A7alves+Lessa%2C+8%2C+Governador+Valadares%2C+MG" target="_blank" rel="noopener">Ver no mapa</a></div>
+</article>
+
+<article class="card" id="mineirao-rua-sandalo-91" data-search="mineirao  rua sandalo, 91" data-perto="0" data-cat="supermercados">
+  <div class="card-top">
+    <h3>Mineirão</h3>
+    
+  </div>
+  
+  <p class="addr">Rua Sândalo, 91</p>
+  <div class="dist">~5,2 km · ~62 min a pé <span class="approx">aprox.</span></div>
+  <div class="actions"><a class="btn call" href="tel:+553132741669">Ligar (31) 3274-1669</a><a class="btn maps" href="https://www.google.com/maps/search/?api=1&amp;query=Rua+S%C3%A2ndalo%2C+91%2C+Governador+Valadares%2C+MG" target="_blank" rel="noopener">Ver no mapa</a></div>
+</article>
+
+<article class="card" id="acougue-frasson-rua-arapoca-72" data-search="acougue frasson  rua arapoca, 72" data-perto="0" data-cat="supermercados">
+  <div class="card-top">
+    <h3>Açougue Frasson</h3>
+    
+  </div>
+  
+  <p class="addr">Rua Arapoca, 72</p>
+  <div class="dist">~5,7 km · ~68 min a pé <span class="approx">aprox.</span></div>
+  <div class="actions"><a class="btn call" href="tel:+553332719906">Ligar (33) 3271-9906</a><a class="btn maps" href="https://www.google.com/maps/search/?api=1&amp;query=Rua+Arapoca%2C+72%2C+Governador+Valadares%2C+MG" target="_blank" rel="noopener">Ver no mapa</a></div>
+</article>
+
+<article class="card" id="mercearia-karlipp-rua-arapoca-347" data-search="mercearia karlipp  rua arapoca, 347" data-perto="0" data-cat="supermercados">
+  <div class="card-top">
+    <h3>Mercearia Karlipp</h3>
+    
+  </div>
+  
+  <p class="addr">Rua Arapoca, 347</p>
+  <div class="dist">~5,7 km · ~68 min a pé <span class="approx">aprox.</span></div>
+  <div class="actions"><a class="btn call" href="tel:+5533988216014">Ligar (33) 98821-6014</a><a class="btn maps" href="https://www.google.com/maps/search/?api=1&amp;query=Rua+Arapoca%2C+347%2C+Governador+Valadares%2C+MG" target="_blank" rel="noopener">Ver no mapa</a></div>
+</article>
+
+<article class="card" id="supermercado-rio-doce-avenida-wenceslau-braz-897" data-search="supermercado rio doce  avenida wenceslau braz, 897" data-perto="0" data-cat="supermercados">
+  <div class="card-top">
+    <h3>Supermercado Rio Doce</h3>
+    
+  </div>
+  
+  <p class="addr">Avenida Wenceslau Braz, 897</p>
+  <div class="dist">~5,8 km · ~70 min a pé <span class="approx">aprox.</span></div>
+  <div class="actions"><a class="btn call" href="tel:+553332123522">Ligar (33) 3212-3522</a><a class="btn maps" href="https://www.google.com/maps/search/?api=1&amp;query=Avenida+Wenceslau+Braz%2C+897%2C+Governador+Valadares%2C+MG" target="_blank" rel="noopener">Ver no mapa</a></div>
+</article>
+
+<article class="card" id="supermercado-rio-doce-avenida-wenceslau-braz-2838" data-search="supermercado rio doce  avenida wenceslau braz, 2838" data-perto="0" data-cat="supermercados">
+  <div class="card-top">
+    <h3>Supermercado Rio Doce</h3>
+    
+  </div>
+  
+  <p class="addr">Avenida Wenceslau Braz, 2838</p>
+  <div class="dist">~5,8 km · ~70 min a pé <span class="approx">aprox.</span></div>
+  <div class="actions"><a class="btn maps" href="https://www.google.com/maps/search/?api=1&amp;query=Avenida+Wenceslau+Braz%2C+2838%2C+Governador+Valadares%2C+MG" target="_blank" rel="noopener">Ver no mapa</a></div>
+</article>
+
+<article class="card" id="pague-pouco-supermercado-rua-guarapari-197" data-search="pague pouco supermercado  rua guarapari, 197" data-perto="0" data-cat="supermercados">
+  <div class="card-top">
+    <h3>Pague Pouco Supermercado</h3>
+    
+  </div>
+  
+  <p class="addr">Rua Guarapari, 197</p>
+  <div class="dist">~5,8 km · ~70 min a pé <span class="approx">aprox.</span></div>
+  <div class="actions"><a class="btn maps" href="https://www.google.com/maps/search/?api=1&amp;query=Rua+Guarapari%2C+197%2C+Governador+Valadares%2C+MG" target="_blank" rel="noopener">Ver no mapa</a></div>
+</article>
+
+<article class="card" id="mercearia-juarez-rua-marcus-vinicius-de-carvalho-gomes-21" data-search="mercearia juarez  rua marcus vinicius de carvalho gomes, 21" data-perto="0" data-cat="supermercados">
+  <div class="card-top">
+    <h3>Mercearia Juarez</h3>
+    
+  </div>
+  
+  <p class="addr">Rua Marcus Vinicius de Carvalho Gomes, 21</p>
+  <div class="dist">~6,1 km · ~74 min a pé <span class="approx">aprox.</span></div>
+  <div class="actions"><a class="btn call" href="tel:+553332727179">Ligar (33) 3272-7179</a><a class="btn maps" href="https://www.google.com/maps/search/?api=1&amp;query=Rua+Marcus+Vinicius+de+Carvalho+Gomes%2C+21%2C+Governador+Valadares%2C+MG" target="_blank" rel="noopener">Ver no mapa</a></div>
+</article>
+
+<article class="card" id="mercearia-e-acougue-esquinao-rua-noberto-luiz-de-almeida-645" data-search="mercearia e acougue esquinao  rua noberto luiz de almeida, 645" data-perto="0" data-cat="supermercados">
+  <div class="card-top">
+    <h3>Mercearia e Açougue Esquinão</h3>
+    
+  </div>
+  
+  <p class="addr">Rua Noberto Luiz de Almeida, 645</p>
+  <div class="dist">~6,2 km · ~75 min a pé <span class="approx">aprox.</span></div>
+  <div class="actions"><a class="btn call" href="tel:+553332120600">Ligar (33) 3212-0600</a><a class="btn maps" href="https://www.google.com/maps/search/?api=1&amp;query=Rua+Noberto+Luiz+de+Almeida%2C+645%2C+Governador+Valadares%2C+MG" target="_blank" rel="noopener">Ver no mapa</a></div>
+</article>
+
+<article class="card" id="efigenia-conveniencia-avenida-bromelias-47" data-search="efigenia conveniencia  avenida bromelias, 47" data-perto="0" data-cat="supermercados">
+  <div class="card-top">
+    <h3>Efigênia Conveniência</h3>
+    
+  </div>
+  
+  <p class="addr">Avenida Bromélias, 47</p>
+  <div class="dist">~6,3 km · ~75 min a pé <span class="approx">aprox.</span></div>
+  <div class="actions"><a class="btn call" href="tel:+5533998280578">Ligar (33) 99828-0578</a><a class="btn maps" href="https://www.google.com/maps/search/?api=1&amp;query=Avenida+Brom%C3%A9lias%2C+47%2C+Governador+Valadares%2C+MG" target="_blank" rel="noopener">Ver no mapa</a></div>
+</article>
+
+<article class="card" id="mercearia-atalaia-rua-manoel-batista-dos-santos-140-loja" data-search="mercearia atalaia  rua manoel batista dos santos, 140 - loja" data-perto="0" data-cat="supermercados">
+  <div class="card-top">
+    <h3>Mercearia Atalaia</h3>
+    
+  </div>
+  
+  <p class="addr">Rua Manoel Batista dos Santos, 140 - loja</p>
+  <div class="dist">~6,7 km · ~80 min a pé <span class="approx">aprox.</span></div>
+  <div class="actions"><a class="btn call" href="tel:+553332732597">Ligar (33) 3273-2597</a><a class="btn maps" href="https://www.google.com/maps/search/?api=1&amp;query=Rua+Manoel+Batista+dos+Santos%2C+140+-+loja%2C+Governador+Valadares%2C+MG" target="_blank" rel="noopener">Ver no mapa</a></div>
+</article>
+
+<article class="card" id="cascao-variedades-avenida-washington-luiz-2781" data-search="cascao variedades  avenida washington luiz, 2781" data-perto="0" data-cat="supermercados">
+  <div class="card-top">
+    <h3>Cascão Variedades</h3>
+    
+  </div>
+  
+  <p class="addr">Avenida Washington Luiz, 2781</p>
+  <div class="dist">~7,6 km · ~92 min a pé <span class="approx">aprox.</span></div>
+  <div class="actions"><a class="btn call" href="tel:+5533999739840">Ligar (33) 99973-9840</a><a class="btn maps" href="https://www.google.com/maps/search/?api=1&amp;query=Avenida+Washington+Luiz%2C+2781%2C+Governador+Valadares%2C+MG" target="_blank" rel="noopener">Ver no mapa</a></div>
+</article>
+
+<article class="card" id="big-mais-supermercados-avenida-carlos-gomes-209" data-search="big mais supermercados  avenida carlos gomes, 209" data-perto="0" data-cat="supermercados">
+  <div class="card-top">
+    <h3>Big Mais Supermercados</h3>
+    
+  </div>
+  
+  <p class="addr">Avenida Carlos Gomes, 209</p>
+  <div class="dist unknown">Distância não confirmada</div>
+  <div class="actions"><a class="btn call" href="tel:+553332787200">Ligar (33) 3278-7200</a><a class="btn maps" href="https://www.google.com/maps/search/?api=1&amp;query=Avenida+Carlos+Gomes%2C+209%2C+Governador+Valadares%2C+MG" target="_blank" rel="noopener">Ver no mapa</a></div>
+</article>
+
+<article class="card" id="epa-plus-avenida-brasil-3790" data-search="epa plus  avenida brasil, 3790" data-perto="0" data-cat="supermercados">
+  <div class="card-top">
+    <h3>EPA Plus</h3>
+    
+  </div>
+  
+  <p class="addr">Avenida Brasil, 3790</p>
+  <div class="dist unknown">Distância não confirmada</div>
+  <div class="actions"><a class="btn call" href="tel:+553332733983">Ligar (33) 3273-3983</a><a class="btn maps" href="https://www.google.com/maps/search/?api=1&amp;query=Avenida+Brasil%2C+3790%2C+Governador+Valadares%2C+MG" target="_blank" rel="noopener">Ver no mapa</a></div>
+</article>
+
+<article class="card" id="mercadao-do-povo-rua-v-597" data-search="mercadao do povo  rua v, 597" data-perto="0" data-cat="supermercados">
+  <div class="card-top">
+    <h3>Mercadão do Povo</h3>
+    
+  </div>
+  
+  <p class="addr">Rua V, 597</p>
+  <div class="dist unknown">Distância não confirmada</div>
+  <div class="actions"><a class="btn call" href="tel:+553332257495">Ligar (33) 3225-7495</a><a class="btn maps" href="https://www.google.com/maps/search/?api=1&amp;query=Rua+V%2C+597%2C+Governador+Valadares%2C+MG" target="_blank" rel="noopener">Ver no mapa</a></div>
+</article>
+
+<article class="card" id="mercearia-mix-rua-12-70" data-search="mercearia mix  rua 12, 70" data-perto="0" data-cat="supermercados">
+  <div class="card-top">
+    <h3>Mercearia Mix</h3>
+    
+  </div>
+  
+  <p class="addr">Rua 12, 70</p>
+  <div class="dist unknown">Distância não confirmada</div>
+  <div class="actions"><a class="btn call" href="tel:+553330162159">Ligar (33) 3016-2159</a><a class="btn maps" href="https://www.google.com/maps/search/?api=1&amp;query=Rua+12%2C+70%2C+Governador+Valadares%2C+MG" target="_blank" rel="noopener">Ver no mapa</a></div>
+</article>
+
+<article class="card" id="super-lar-mercearia-rua-dezesseis-514" data-search="super lar mercearia  rua dezesseis, 514" data-perto="0" data-cat="supermercados">
+  <div class="card-top">
+    <h3>Super Lar Mercearia</h3>
+    
+  </div>
+  
+  <p class="addr">Rua Dezesseis, 514</p>
+  <div class="dist unknown">Distância não confirmada</div>
+  <div class="actions"><a class="btn call" href="tel:+553332730676">Ligar (33) 3273-0676</a><a class="btn maps" href="https://www.google.com/maps/search/?api=1&amp;query=Rua+Dezesseis%2C+514%2C+Governador+Valadares%2C+MG" target="_blank" rel="noopener">Ver no mapa</a></div>
+</article>
+
+<article class="card" id="supermercado-coelho-diniz-09-avenida-gra-duquesa-de-luxemburgo-4500" data-search="supermercado coelho diniz 09  avenida gra duquesa de luxemburgo, 4500" data-perto="0" data-cat="supermercados">
+  <div class="card-top">
+    <h3>Supermercado Coelho Diniz 09</h3>
+    
+  </div>
+  
+  <p class="addr">Avenida Grã Duquesa de Luxemburgo, 4500</p>
+  <div class="dist unknown">Distância não confirmada</div>
+  <div class="actions"><a class="btn call" href="tel:+553332127800">Ligar (33) 3212-7800</a><a class="btn maps" href="https://www.google.com/maps/search/?api=1&amp;query=Avenida+Gr%C3%A3+Duquesa+de+Luxemburgo%2C+4500%2C+Governador+Valadares%2C+MG" target="_blank" rel="noopener">Ver no mapa</a></div>
+</article>
+
+<article class="card" id="supermercado-coelho-diniz-11-rua-quintino-bocaiuva-700" data-search="supermercado coelho diniz 11  rua quintino bocaiuva, 700" data-perto="0" data-cat="supermercados">
+  <div class="card-top">
+    <h3>Supermercado Coelho Diniz 11</h3>
+    
+  </div>
+  
+  <p class="addr">Rua Quintino Bocaiuva, 700</p>
+  <div class="dist unknown">Distância não confirmada</div>
+  <div class="actions"><a class="btn call" href="tel:+553332134200">Ligar (33) 3213-4200</a><a class="btn maps" href="https://www.google.com/maps/search/?api=1&amp;query=Rua+Quintino+Bocaiuva%2C+700%2C+Governador+Valadares%2C+MG" target="_blank" rel="noopener">Ver no mapa</a></div>
+</article>
+
+<article class="card" id="supermercados-bh-avenida-brasil-3790" data-search="supermercados bh  avenida brasil, 3790" data-perto="0" data-cat="supermercados">
+  <div class="card-top">
+    <h3>Supermercados BH</h3>
+    
+  </div>
+  
+  <p class="addr">Avenida Brasil, 3790</p>
+  <div class="dist unknown">Distância não confirmada</div>
+  <div class="actions"><a class="btn call" href="tel:+553136381467">Ligar (31) 3638-1467</a><a class="btn maps" href="https://www.google.com/maps/search/?api=1&amp;query=Avenida+Brasil%2C+3790%2C+Governador+Valadares%2C+MG" target="_blank" rel="noopener">Ver no mapa</a></div>
+</article>
+  </div>
+</section>
+<section class="section" id="farmacias" data-sec="farmacias">
+  <h2>Farmácias e drogarias <span class="count">33</span></h2>
+  <div class="grid">
+    
+<article class="card" id="drogarias-vaz-rua-pecanha-663" data-search="drogarias vaz  rua pecanha, 663" data-perto="1" data-cat="farmacias">
+  <div class="card-top">
+    <h3>Drogarias Vaz</h3>
+    <span class="badge perto">Perto do trabalho</span>
+  </div>
+  
+  <p class="addr">Rua Peçanha, 663</p>
+  <div class="dist">~130 m · ~2 min a pé <span class="approx">aprox.</span></div>
+  <div class="actions"><a class="btn call" href="tel:+553332754884">Ligar (33) 3275-4884</a><a class="btn maps" href="https://www.google.com/maps/search/?api=1&amp;query=Rua+Pe%C3%A7anha%2C+663%2C+Governador+Valadares%2C+MG" target="_blank" rel="noopener">Ver no mapa</a></div>
+</article>
+
+<article class="card" id="a-botica-rua-afonso-pena-2646" data-search="a botica  rua afonso pena, 2646" data-perto="1" data-cat="farmacias">
+  <div class="card-top">
+    <h3>A Botica</h3>
+    <span class="badge perto">Perto do trabalho</span>
+  </div>
+  
+  <p class="addr">Rua Afonso Pena, 2646</p>
+  <div class="dist">~155 m · ~2 min a pé</div>
+  <div class="actions"><a class="btn call" href="tel:+553332714540">Ligar (33) 3271-4540</a><a class="btn maps" href="https://www.google.com/maps/search/?api=1&amp;query=Rua+Afonso+Pena%2C+2646%2C+Governador+Valadares%2C+MG" target="_blank" rel="noopener">Ver no mapa</a></div>
+</article>
+
+<article class="card" id="drogaria-ultra-popular-rua-israel-pinheiro-2250" data-search="drogaria ultra popular  rua israel pinheiro, 2250" data-perto="1" data-cat="farmacias">
+  <div class="card-top">
+    <h3>Drogaria Ultra Popular</h3>
+    <span class="badge perto">Perto do trabalho</span>
+  </div>
+  
+  <p class="addr">Rua Israel Pinheiro, 2250</p>
+  <div class="dist">~351 m · ~4 min a pé <span class="approx">aprox.</span></div>
+  <div class="actions"><a class="btn call" href="tel:+5537999708512">Ligar (37) 99970-8512</a><a class="btn maps" href="https://www.google.com/maps/search/?api=1&amp;query=Rua+Israel+Pinheiro%2C+2250%2C+Governador+Valadares%2C+MG" target="_blank" rel="noopener">Ver no mapa</a></div>
+</article>
+
+<article class="card" id="drogarias-vaz-rua-sete-de-setembro-2718-a" data-search="drogarias vaz  rua sete de setembro, 2718 - a" data-perto="1" data-cat="farmacias">
+  <div class="card-top">
+    <h3>Drogarias Vaz</h3>
+    <span class="badge perto">Perto do trabalho</span>
+  </div>
+  
+  <p class="addr">Rua Sete de Setembro, 2718 - A</p>
+  <div class="dist">~357 m · ~4 min a pé <span class="approx">aprox.</span></div>
+  <div class="actions"><a class="btn call" href="tel:+553332754884">Ligar (33) 3275-4884</a><a class="btn maps" href="https://www.google.com/maps/search/?api=1&amp;query=Rua+Sete+de+Setembro%2C+2718+-+A%2C+Governador+Valadares%2C+MG" target="_blank" rel="noopener">Ver no mapa</a></div>
+</article>
+
+<article class="card" id="farmacia-indiana-rua-sete-de-setembro-2710" data-search="farmacia indiana  rua sete de setembro, 2710" data-perto="1" data-cat="farmacias">
+  <div class="card-top">
+    <h3>Farmácia Indiana</h3>
+    <span class="badge perto">Perto do trabalho</span>
+  </div>
+  
+  <p class="addr">Rua Sete de Setembro, 2710</p>
+  <div class="dist">~357 m · ~4 min a pé</div>
+  <div class="actions"><a class="btn call" href="tel:+553335291300">Ligar (33) 3529-1300</a><a class="btn maps" href="https://www.google.com/maps/search/?api=1&amp;query=Rua+Sete+de+Setembro%2C+2710%2C+Governador+Valadares%2C+MG" target="_blank" rel="noopener">Ver no mapa</a></div>
+</article>
+
+<article class="card" id="farmacia-indiana-rua-marechal-floriano-988" data-search="farmacia indiana  rua marechal floriano, 988" data-perto="1" data-cat="farmacias">
+  <div class="card-top">
+    <h3>Farmácia Indiana</h3>
+    <span class="badge perto">Perto do trabalho</span>
+  </div>
+  
+  <p class="addr">Rua Marechal Floriano, 988</p>
+  <div class="dist">~456 m · ~5 min a pé <span class="approx">aprox.</span></div>
+  <div class="actions"><a class="btn call" href="tel:+553335291300">Ligar (33) 3529-1300</a><a class="btn maps" href="https://www.google.com/maps/search/?api=1&amp;query=Rua+Marechal+Floriano%2C+988%2C+Governador+Valadares%2C+MG" target="_blank" rel="noopener">Ver no mapa</a></div>
+</article>
+
+<article class="card" id="drogaria-niquinho-rua-marechal-floriano-1096" data-search="drogaria niquinho  rua marechal floriano, 1096" data-perto="1" data-cat="farmacias">
+  <div class="card-top">
+    <h3>Drogaria Niquinho</h3>
+    <span class="badge perto">Perto do trabalho</span>
+  </div>
+  
+  <p class="addr">Rua Marechal Floriano, 1096</p>
+  <div class="dist">~562 m · ~7 min a pé <span class="approx">aprox.</span></div>
+  <div class="actions"><a class="btn call" href="tel:+553332712324">Ligar (33) 3271-2324</a><a class="btn maps" href="https://www.google.com/maps/search/?api=1&amp;query=Rua+Marechal+Floriano%2C+1096%2C+Governador+Valadares%2C+MG" target="_blank" rel="noopener">Ver no mapa</a></div>
+</article>
+
+<article class="card" id="farmacia-indiana-avenida-sete-de-setembro-3187-letra-b" data-search="farmacia indiana  avenida sete de setembro, 3187 - letra b" data-perto="1" data-cat="farmacias">
+  <div class="card-top">
+    <h3>Farmácia Indiana</h3>
+    <span class="badge perto">Perto do trabalho</span>
+  </div>
+  
+  <p class="addr">Avenida Sete de Setembro, 3187 - letra B</p>
+  <div class="dist">~570 m · ~7 min a pé <span class="approx">aprox.</span></div>
+  <div class="actions"><a class="btn call" href="tel:+553335291301">Ligar (33) 3529-1301</a><a class="btn maps" href="https://www.google.com/maps/search/?api=1&amp;query=Avenida+Sete+de+Setembro%2C+3187+-+letra+B%2C+Governador+Valadares%2C+MG" target="_blank" rel="noopener">Ver no mapa</a></div>
+</article>
+
+<article class="card" id="farmacia-indiana-avenida-brasil-3630" data-search="farmacia indiana  avenida brasil, 3630" data-perto="1" data-cat="farmacias">
+  <div class="card-top">
+    <h3>Farmácia Indiana</h3>
+    <span class="badge perto">Perto do trabalho</span>
+  </div>
+  
+  <p class="addr">Avenida Brasil, 3630</p>
+  <div class="dist">~666 m · ~8 min a pé <span class="approx">aprox.</span></div>
+  <div class="actions"><a class="btn call" href="tel:+553335211666">Ligar (33) 3521-1666</a><a class="btn maps" href="https://www.google.com/maps/search/?api=1&amp;query=Avenida+Brasil%2C+3630%2C+Governador+Valadares%2C+MG" target="_blank" rel="noopener">Ver no mapa</a></div>
+</article>
+
+<article class="card" id="drogaria-esplanada-rua-afonso-pena-2081" data-search="drogaria esplanada  rua afonso pena, 2081" data-perto="1" data-cat="farmacias">
+  <div class="card-top">
+    <h3>Drogaria Esplanada</h3>
+    <span class="badge perto">Perto do trabalho</span>
+  </div>
+  
+  <p class="addr">Rua Afonso Pena, 2081</p>
+  <div class="dist">~671 m · ~8 min a pé</div>
+  <div class="actions"><a class="btn call" href="tel:+553332717438">Ligar (33) 3271-7438</a><a class="btn maps" href="https://www.google.com/maps/search/?api=1&amp;query=Rua+Afonso+Pena%2C+2081%2C+Governador+Valadares%2C+MG" target="_blank" rel="noopener">Ver no mapa</a></div>
+</article>
+
+<article class="card" id="drogaria-do-povo-rua-marechal-floriano-1498" data-search="drogaria do povo  rua marechal floriano, 1498" data-perto="1" data-cat="farmacias">
+  <div class="card-top">
+    <h3>Drogaria do Povo</h3>
+    <span class="badge perto">Perto do trabalho</span>
+  </div>
+  
+  <p class="addr">Rua Marechal Floriano, 1498</p>
+  <div class="dist">~820 m · ~10 min a pé <span class="approx">aprox.</span></div>
+  <div class="actions"><a class="btn call" href="tel:+553332729066">Ligar (33) 3272-9066</a><a class="btn maps" href="https://www.google.com/maps/search/?api=1&amp;query=Rua+Marechal+Floriano%2C+1498%2C+Governador+Valadares%2C+MG" target="_blank" rel="noopener">Ver no mapa</a></div>
+</article>
+
+<article class="card" id="farmacia-indiana-avenida-minas-gerais-1430" data-search="farmacia indiana  avenida minas gerais, 1430" data-perto="1" data-cat="farmacias">
+  <div class="card-top">
+    <h3>Farmácia Indiana</h3>
+    <span class="badge perto">Perto do trabalho</span>
+  </div>
+  
+  <p class="addr">Avenida Minas Gerais, 1430</p>
+  <div class="dist">~928 m · ~11 min a pé <span class="approx">aprox.</span></div>
+  <div class="actions"><a class="btn call" href="tel:+553335291300">Ligar (33) 3529-1300</a><a class="btn maps" href="https://www.google.com/maps/search/?api=1&amp;query=Avenida+Minas+Gerais%2C+1430%2C+Governador+Valadares%2C+MG" target="_blank" rel="noopener">Ver no mapa</a></div>
+</article>
+
+<article class="card" id="farmacia-indiana-avenida-minas-gerais-1497" data-search="farmacia indiana  avenida minas gerais, 1497" data-perto="1" data-cat="farmacias">
+  <div class="card-top">
+    <h3>Farmácia Indiana</h3>
+    <span class="badge perto">Perto do trabalho</span>
+  </div>
+  
+  <p class="addr">Avenida Minas Gerais, 1497</p>
+  <div class="dist">~994 m · ~12 min a pé <span class="approx">aprox.</span></div>
+  <div class="actions"><a class="btn call" href="tel:+553335291300">Ligar (33) 3529-1300</a><a class="btn maps" href="https://www.google.com/maps/search/?api=1&amp;query=Avenida+Minas+Gerais%2C+1497%2C+Governador+Valadares%2C+MG" target="_blank" rel="noopener">Ver no mapa</a></div>
+</article>
+
+<article class="card" id="farmacia-indiana-lj37-rua-israel-pinheiro-3898" data-search="farmacia indiana lj37  rua israel pinheiro, 3898" data-perto="0" data-cat="farmacias">
+  <div class="card-top">
+    <h3>Farmácia Indiana Lj37</h3>
+    
+  </div>
+  
+  <p class="addr">Rua Israel Pinheiro, 3898</p>
+  <div class="dist">~1,4 km · ~17 min a pé <span class="approx">aprox.</span></div>
+  <div class="actions"><a class="btn call" href="tel:+553335291300">Ligar (33) 3529-1300</a><a class="btn maps" href="https://www.google.com/maps/search/?api=1&amp;query=Rua+Israel+Pinheiro%2C+3898%2C+Governador+Valadares%2C+MG" target="_blank" rel="noopener">Ver no mapa</a></div>
+</article>
+
+<article class="card" id="farmacia-indiana-rua-israel-pinheiro-1104" data-search="farmacia indiana  rua israel pinheiro, 1104" data-perto="0" data-cat="farmacias">
+  <div class="card-top">
+    <h3>Farmácia Indiana</h3>
+    
+  </div>
+  
+  <p class="addr">Rua Israel Pinheiro, 1104</p>
+  <div class="dist">~1,6 km · ~19 min a pé <span class="approx">aprox.</span></div>
+  <div class="actions"><a class="btn call" href="tel:+553335291301">Ligar (33) 3529-1301</a><a class="btn maps" href="https://www.google.com/maps/search/?api=1&amp;query=Rua+Israel+Pinheiro%2C+1104%2C+Governador+Valadares%2C+MG" target="_blank" rel="noopener">Ver no mapa</a></div>
+</article>
+
+<article class="card" id="farmacia-indiana-avenida-doutor-raimundo-monteiro-resende-4345" data-search="farmacia indiana  avenida doutor raimundo monteiro resende, 4345" data-perto="0" data-cat="farmacias">
+  <div class="card-top">
+    <h3>Farmácia Indiana</h3>
+    
+  </div>
+  
+  <p class="addr">Avenida Doutor Raimundo Monteiro Resende, 4345</p>
+  <div class="dist">~1,7 km · ~21 min a pé</div>
+  <div class="actions"><a class="btn call" href="tel:+553332735042">Ligar (33) 3273-5042</a><a class="btn maps" href="https://www.google.com/maps/search/?api=1&amp;query=Avenida+Doutor+Raimundo+Monteiro+Resende%2C+4345%2C+Governador+Valadares%2C+MG" target="_blank" rel="noopener">Ver no mapa</a></div>
+</article>
+
+<article class="card" id="drogaria-lirio-resende-rua-treze-de-maio-774" data-search="drogaria lirio resende  rua treze de maio, 774" data-perto="0" data-cat="farmacias">
+  <div class="card-top">
+    <h3>Drogaria Lírio Resende</h3>
+    
+  </div>
+  
+  <p class="addr">Rua Treze de Maio, 774</p>
+  <div class="dist">~2,2 km · ~27 min a pé <span class="approx">aprox.</span></div>
+  <div class="actions"><a class="btn call" href="tel:+553332219788">Ligar (33) 3221-9788</a><a class="btn maps" href="https://www.google.com/maps/search/?api=1&amp;query=Rua+Treze+de+Maio%2C+774%2C+Governador+Valadares%2C+MG" target="_blank" rel="noopener">Ver no mapa</a></div>
+</article>
+
+<article class="card" id="farmacia-indiana-avenida-jk-1474" data-search="farmacia indiana  avenida jk, 1474" data-perto="0" data-cat="farmacias">
+  <div class="card-top">
+    <h3>Farmácia Indiana</h3>
+    
+  </div>
+  
+  <p class="addr">Avenida JK, 1474</p>
+  <div class="dist">~2,5 km · ~30 min a pé <span class="approx">aprox.</span></div>
+  <div class="actions"><a class="btn call" href="tel:+553335291300">Ligar (33) 3529-1300</a><a class="btn maps" href="https://www.google.com/maps/search/?api=1&amp;query=Avenida+JK%2C+1474%2C+Governador+Valadares%2C+MG" target="_blank" rel="noopener">Ver no mapa</a></div>
+</article>
+
+<article class="card" id="farmacia-indiana-rua-jose-ivair-ferreira-mattos-694" data-search="farmacia indiana  rua jose ivair ferreira mattos, 694" data-perto="0" data-cat="farmacias">
+  <div class="card-top">
+    <h3>Farmácia Indiana</h3>
+    
+  </div>
+  
+  <p class="addr">Rua José Ivair Ferreira Mattos, 694</p>
+  <div class="dist">~2,5 km · ~30 min a pé <span class="approx">aprox.</span></div>
+  <div class="actions"><a class="btn call" href="tel:+553335291301">Ligar (33) 3529-1301</a><a class="btn maps" href="https://www.google.com/maps/search/?api=1&amp;query=Rua+Jos%C3%A9+Ivair+Ferreira+Mattos%2C+694%2C+Governador+Valadares%2C+MG" target="_blank" rel="noopener">Ver no mapa</a></div>
+</article>
+
+<article class="card" id="farmacia-indiana-rua-chafic-homaidan-1300" data-search="farmacia indiana  rua chafic homaidan, 1300" data-perto="0" data-cat="farmacias">
+  <div class="card-top">
+    <h3>Farmácia Indiana</h3>
+    
+  </div>
+  
+  <p class="addr">Rua Chafic Homaidan, 1300</p>
+  <div class="dist">~2,7 km · ~33 min a pé <span class="approx">aprox.</span></div>
+  <div class="actions"><a class="btn call" href="tel:+553335291301">Ligar (33) 3529-1301</a><a class="btn maps" href="https://www.google.com/maps/search/?api=1&amp;query=Rua+Chafic+Homaidan%2C+1300%2C+Governador+Valadares%2C+MG" target="_blank" rel="noopener">Ver no mapa</a></div>
+</article>
+
+<article class="card" id="farmacia-indiana-rua-israel-pinheiro-2582" data-search="farmacia indiana  rua israel pinheiro, 2582" data-perto="0" data-cat="farmacias">
+  <div class="card-top">
+    <h3>Farmácia Indiana</h3>
+    
+  </div>
+  
+  <p class="addr">Rua Israel Pinheiro, 2582</p>
+  <div class="dist">~2,9 km · ~35 min a pé <span class="approx">aprox.</span></div>
+  <div class="actions"><a class="btn call" href="tel:+5533999643523">Ligar (33) 99964-3523</a><a class="btn maps" href="https://www.google.com/maps/search/?api=1&amp;query=Rua+Israel+Pinheiro%2C+2582%2C+Governador+Valadares%2C+MG" target="_blank" rel="noopener">Ver no mapa</a></div>
+</article>
+
+<article class="card" id="farmacia-indiana-rua-israel-pinheiro-3359" data-search="farmacia indiana  rua israel pinheiro, 3359" data-perto="0" data-cat="farmacias">
+  <div class="card-top">
+    <h3>Farmácia Indiana</h3>
+    
+  </div>
+  
+  <p class="addr">Rua Israel Pinheiro, 3359</p>
+  <div class="dist">~2,9 km · ~35 min a pé <span class="approx">aprox.</span></div>
+  <div class="actions"><a class="btn call" href="tel:+553332711212">Ligar (33) 3271-1212</a><a class="btn maps" href="https://www.google.com/maps/search/?api=1&amp;query=Rua+Israel+Pinheiro%2C+3359%2C+Governador+Valadares%2C+MG" target="_blank" rel="noopener">Ver no mapa</a></div>
+</article>
+
+<article class="card" id="farmacia-indiana-rua-israel-pinheiro-2743" data-search="farmacia indiana  rua israel pinheiro, 2743" data-perto="0" data-cat="farmacias">
+  <div class="card-top">
+    <h3>Farmácia Indiana</h3>
+    
+  </div>
+  
+  <p class="addr">Rua Israel Pinheiro, 2743</p>
+  <div class="dist">~2,9 km · ~35 min a pé <span class="approx">aprox.</span></div>
+  <div class="actions"><a class="btn call" href="tel:+553335291300">Ligar (33) 3529-1300</a><a class="btn maps" href="https://www.google.com/maps/search/?api=1&amp;query=Rua+Israel+Pinheiro%2C+2743%2C+Governador+Valadares%2C+MG" target="_blank" rel="noopener">Ver no mapa</a></div>
+</article>
+
+<article class="card" id="farmacia-indiana-avenida-rio-bahia-45" data-search="farmacia indiana  avenida rio bahia, 45" data-perto="0" data-cat="farmacias">
+  <div class="card-top">
+    <h3>Farmácia Indiana</h3>
+    
+  </div>
+  
+  <p class="addr">Avenida Rio Bahia, 45</p>
+  <div class="dist">~3,1 km · ~37 min a pé <span class="approx">aprox.</span></div>
+  <div class="actions"><a class="btn call" href="tel:+553335291300">Ligar (33) 3529-1300</a><a class="btn maps" href="https://www.google.com/maps/search/?api=1&amp;query=Avenida+Rio+Bahia%2C+45%2C+Governador+Valadares%2C+MG" target="_blank" rel="noopener">Ver no mapa</a></div>
+</article>
+
+<article class="card" id="farmacia-indiana-rua-paulo-deslandes-353" data-search="farmacia indiana  rua paulo deslandes, 353" data-perto="0" data-cat="farmacias">
+  <div class="card-top">
+    <h3>Farmácia Indiana</h3>
+    
+  </div>
+  
+  <p class="addr">Rua Paulo Deslandes, 353</p>
+  <div class="dist">~3,4 km · ~40 min a pé <span class="approx">aprox.</span></div>
+  <div class="actions"><a class="btn call" href="tel:+553335291300">Ligar (33) 3529-1300</a><a class="btn maps" href="https://www.google.com/maps/search/?api=1&amp;query=Rua+Paulo+Deslandes%2C+353%2C+Governador+Valadares%2C+MG" target="_blank" rel="noopener">Ver no mapa</a></div>
+</article>
+
+<article class="card" id="farmacia-indiana-avenida-engenheiro-roberto-lassance-1644-a" data-search="farmacia indiana  avenida engenheiro roberto lassance, 1644 - a" data-perto="0" data-cat="farmacias">
+  <div class="card-top">
+    <h3>Farmácia Indiana</h3>
+    
+  </div>
+  
+  <p class="addr">Avenida Engenheiro Roberto Lassance, 1644 - A</p>
+  <div class="dist">~3,6 km · ~43 min a pé <span class="approx">aprox.</span></div>
+  <div class="actions"><a class="btn call" href="tel:+553335291300">Ligar (33) 3529-1300</a><a class="btn maps" href="https://www.google.com/maps/search/?api=1&amp;query=Avenida+Engenheiro+Roberto+Lassance%2C+1644+-+A%2C+Governador+Valadares%2C+MG" target="_blank" rel="noopener">Ver no mapa</a></div>
+</article>
+
+<article class="card" id="farmacia-indiana-rua-vale-formoso-333" data-search="farmacia indiana  rua vale formoso, 333" data-perto="0" data-cat="farmacias">
+  <div class="card-top">
+    <h3>Farmácia Indiana</h3>
+    
+  </div>
+  
+  <p class="addr">Rua Vale Formoso, 333</p>
+  <div class="dist">~4,3 km · ~51 min a pé <span class="approx">aprox.</span></div>
+  <div class="actions"><a class="btn call" href="tel:+553335291300">Ligar (33) 3529-1300</a><a class="btn maps" href="https://www.google.com/maps/search/?api=1&amp;query=Rua+Vale+Formoso%2C+333%2C+Governador+Valadares%2C+MG" target="_blank" rel="noopener">Ver no mapa</a></div>
+</article>
+
+<article class="card" id="farmacia-indiana-avenida-pecuarista-carlos-machado-rangel-468" data-search="farmacia indiana  avenida pecuarista carlos machado rangel, 468" data-perto="0" data-cat="farmacias">
+  <div class="card-top">
+    <h3>Farmácia Indiana</h3>
+    
+  </div>
+  
+  <p class="addr">Avenida Pecuarista Carlos Machado Rangel, 468</p>
+  <div class="dist">~4,6 km · ~55 min a pé <span class="approx">aprox.</span></div>
+  <div class="actions"><a class="btn call" href="tel:+553335291301">Ligar (33) 3529-1301</a><a class="btn maps" href="https://www.google.com/maps/search/?api=1&amp;query=Avenida+Pecuarista+Carlos+Machado+Rangel%2C+468%2C+Governador+Valadares%2C+MG" target="_blank" rel="noopener">Ver no mapa</a></div>
+</article>
+
+<article class="card" id="farmacia-indiana-avenida-wenceslau-braz-38" data-search="farmacia indiana  avenida wenceslau braz, 38" data-perto="0" data-cat="farmacias">
+  <div class="card-top">
+    <h3>Farmácia Indiana</h3>
+    
+  </div>
+  
+  <p class="addr">Avenida Wenceslau Braz, 38</p>
+  <div class="dist">~5,8 km · ~70 min a pé <span class="approx">aprox.</span></div>
+  <div class="actions"><a class="btn call" href="tel:+553335291300">Ligar (33) 3529-1300</a><a class="btn maps" href="https://www.google.com/maps/search/?api=1&amp;query=Avenida+Wenceslau+Braz%2C+38%2C+Governador+Valadares%2C+MG" target="_blank" rel="noopener">Ver no mapa</a></div>
+</article>
+
+<article class="card" id="drogaria-mais-rua-esmeralda-1923" data-search="drogaria mais  rua esmeralda, 1923" data-perto="0" data-cat="farmacias">
+  <div class="card-top">
+    <h3>Drogaria Mais</h3>
+    
+  </div>
+  
+  <p class="addr">Rua Esmeralda, 1923</p>
+  <div class="dist unknown">Distância não confirmada</div>
+  <div class="actions"><a class="btn call" href="tel:+553332125950">Ligar (33) 3212-5950</a><a class="btn maps" href="https://www.google.com/maps/search/?api=1&amp;query=Rua+Esmeralda%2C+1923%2C+Governador+Valadares%2C+MG" target="_blank" rel="noopener">Ver no mapa</a></div>
+</article>
+
+<article class="card" id="drogaria-ultra-popular-rua-jose-luiz-nogueira-431" data-search="drogaria ultra popular  rua jose luiz nogueira, 431" data-perto="0" data-cat="farmacias">
+  <div class="card-top">
+    <h3>Drogaria Ultra Popular</h3>
+    
+  </div>
+  
+  <p class="addr">Rua José Luiz Nogueira, 431</p>
+  <div class="dist unknown">Distância não confirmada</div>
+  <div class="actions"><a class="btn call" href="tel:+5537999790794">Ligar (37) 99979-0794</a><a class="btn maps" href="https://www.google.com/maps/search/?api=1&amp;query=Rua+Jos%C3%A9+Luiz+Nogueira%2C+431%2C+Governador+Valadares%2C+MG" target="_blank" rel="noopener">Ver no mapa</a></div>
+</article>
+
+<article class="card" id="farmacia-indiana-rua-joao-pinheiro-642" data-search="farmacia indiana  rua joao pinheiro, 642" data-perto="0" data-cat="farmacias">
+  <div class="card-top">
+    <h3>Farmácia Indiana</h3>
+    
+  </div>
+  
+  <p class="addr">Rua João Pinheiro, 642</p>
+  <div class="dist unknown">Distância não confirmada</div>
+  <div class="actions"><a class="btn call" href="tel:+553332711212">Ligar (33) 3271-1212</a><a class="btn maps" href="https://www.google.com/maps/search/?api=1&amp;query=Rua+Jo%C3%A3o+Pinheiro%2C+642%2C+Governador+Valadares%2C+MG" target="_blank" rel="noopener">Ver no mapa</a></div>
+</article>
+
+<article class="card" id="farmacia-indiana-38-praca-julio-soares-38" data-search="farmacia indiana 38  praca julio soares, 38" data-perto="0" data-cat="farmacias">
+  <div class="card-top">
+    <h3>Farmácia Indiana 38</h3>
+    
+  </div>
+  
+  <p class="addr">Praça Júlio Soares, 38</p>
+  <div class="dist unknown">Distância não confirmada</div>
+  <div class="actions"><a class="btn call" href="tel:+553335291300">Ligar (33) 3529-1300</a><a class="btn maps" href="https://www.google.com/maps/search/?api=1&amp;query=Pra%C3%A7a+J%C3%BAlio+Soares%2C+38%2C+Governador+Valadares%2C+MG" target="_blank" rel="noopener">Ver no mapa</a></div>
+</article>
+  </div>
+</section>
+<section class="section" id="outros" data-sec="outros">
+  <h2>Outros <span class="count">1</span></h2>
+  <div class="grid">
+    
+<article class="card" id="leandro-muniz-franca-076402456-rua-b-44-cxpst-2" data-search="leandro muniz franca 076402456  rua b, 44 cxpst 2" data-perto="0" data-cat="outros">
+  <div class="card-top">
+    <h3>Leandro Muniz França 076402456</h3>
+    
+  </div>
+  
+  <p class="addr">Rua B, 44 cxpst 2</p>
+  <div class="dist unknown">Distância não confirmada</div>
+  <div class="actions"><a class="btn call" href="tel:+5533999759205">Ligar (33) 99975-9205</a><a class="btn maps" href="https://www.google.com/maps/search/?api=1&amp;query=Rua+B%2C+44+cxpst+2%2C+Governador+Valadares%2C+MG" target="_blank" rel="noopener">Ver no mapa</a></div>
+</article>
+  </div>
+</section>
+  </main>
+
+  <footer>
+    <div class="wrap">
+      <p>Esta lista veio do aplicativo BigCard (102 estabelecimentos credenciados em Governador Valadares). A aceitação do vale-refeição deve ser confirmada no estabelecimento — a disponibilidade pode variar.</p>
+      <p>As distâncias são aproximadas, em linha reta, a partir de R. Bárbara Heliodora, 399 — Centro, Governador Valadares. O tempo a pé estima um passo de 5 km/h e não considera subidas, semáforos ou o caminho real. Quando o número do imóvel não pôde ser localizado, aparece “distância não confirmada”, em vez de um palpite.</p>
+    </div>
+  </footer>
+
+<script>
+(function () {
+  const q = document.getElementById("q");
+  const near = document.getElementById("nearOnly");
+  const status = document.getElementById("status");
+  const cards = Array.from(document.querySelectorAll(".card"));
+  function norm(s) {
+    return (s || "").normalize("NFD").replace(/[\u0300-\u036f]/g, "").toLowerCase();
+  }
+  function apply() {
+    const text = norm(q.value.trim());
+    const onlyNear = near.checked;
+    let shown = 0;
+    cards.forEach(function (card) {
+      const hay = card.getAttribute("data-search") || "";
+      const isNear = card.getAttribute("data-perto") === "1";
+      const ok = (!text || hay.indexOf(text) !== -1) && (!onlyNear || isNear);
+      card.classList.toggle("hidden-by-filter", !ok);
+      if (ok) shown += 1;
+    });
+    document.querySelectorAll(".section").forEach(function (sec) {
+      const any = Array.from(sec.querySelectorAll(".card")).some(function (c) {
+        return !c.classList.contains("hidden-by-filter");
+      });
+      // Keep a section visible if it still has a note or visible cards
+      const hasNote = !!sec.querySelector(".empty-note") && !onlyNear && !text;
+      sec.classList.toggle("empty", !any && !hasNote);
+    });
+    // Avoid double-counting cards duplicated in the "perto" section
+    const uniqueShown = new Set();
+    cards.forEach(function (card) {
+      if (card.classList.contains("hidden-by-filter")) return;
+      if (card.id && card.id.indexOf("p-") === 0) return;
+      uniqueShown.add(card);
+    });
+    if (text || onlyNear) {
+      status.style.display = "block";
+      const n = uniqueShown.size;
+      status.textContent = n === 1 ? "1 estabelecimento encontrado." : n + " estabelecimentos encontrados.";
+    } else {
+      status.style.display = "none";
+    }
+  }
+  q.addEventListener("input", apply);
+  near.addEventListener("change", apply);
+})();
+</script>
+</body>
+</html>
